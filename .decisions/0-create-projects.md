@@ -1,4 +1,4 @@
-## Todos 
+## Todos
 
 - One parent repository with .decisions for every quarter: {year}-Q{1-4}-{theme}
 - Starting with a normal folder and moving to git submodules once there is a .github workflow
@@ -98,4 +98,3 @@ pnpm-debug.log*
   ]
 }
 ```
-

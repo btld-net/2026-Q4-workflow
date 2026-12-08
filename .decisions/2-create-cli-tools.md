@@ -53,8 +53,6 @@ npm i -D @types/node
 }
 ```
 
-
-
 ## OpenRouter & Cortecs Calls
 
 ```ts
@@ -82,16 +80,15 @@ const streamRes = await cortecs.post('responses', {
 
 const provider = streamRes.headers.get('x-cortecs-provider');
 
-const events = streamRes.body!
-  .pipeThrough(new TextDecoderStream())
-  .pipeThrough(
-    new EventSourceParserStream({
-      maxBufferSize: 1024 * 1024,
-      onError: 'terminate',
-      onComment: () => { /* Skip keep-alives (e.g. ': OPENROUTER PROCESSING') */ },
-    }),
-  );
-
+const events = streamRes.body!.pipeThrough(new TextDecoderStream()).pipeThrough(
+  new EventSourceParserStream({
+    maxBufferSize: 1024 * 1024,
+    onError: 'terminate',
+    onComment: () => {
+      /* Skip keep-alives (e.g. ': OPENROUTER PROCESSING') */
+    },
+  }),
+);
 
 for await (const { event, data } of events) {
   if (data === '[DONE]') break;
@@ -101,21 +98,19 @@ for await (const { event, data } of events) {
   // - Accumulate partial tool-call JSON deltas and run your own tool loop on completion
 }
 
-const decision = await cortecs.post('systemone', {
-  json: { /* state + questions */ },
-  timeout: 8_000,       // Per-attempt limit
-  totalTimeout: 20_000, // Hard ceiling across all retries + backoff
-}).json();
+const decision = await cortecs
+  .post('systemone', {
+    json: {/* state + questions */},
+    timeout: 8_000, // Per-attempt limit
+    totalTimeout: 20_000, // Hard ceiling across all retries + backoff
+  })
+  .json();
 ```
 
 ## Console Output
 
-
-
 ## Additional Packages Used
 
-- Stream Read & Write Zip: 
+- Stream Read & Write Zip:
 - Modify Yaml
 - Modify Markdown
-
-
