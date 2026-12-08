@@ -1,9 +1,59 @@
 # Cli Tools
 
+```bash
+npm i @earendil-works/pi-tui
+npm i -D @types/node
+```
+
 ## Basics
 
-- npm publish without prefix
-- tsconfig
+```json, package.json
+{
+  "name": "btld-{name}",
+  "author": "Florian Rueberg",
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "access": "public"
+  },
+  "version": "0.0.1",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": "./dist/index.mjs",
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "dev": "node index.ts",
+    "build": "tsdown index.ts",
+    "prepublishOnly": "npm run build"
+  }
+}
+```
+
+```json, tsconfig.json
+{
+  "compilerOptions": {
+    // See: https://nodejs.org/api/typescript.html#type-stripping
+
+    "noEmit": true,
+    "target": "esnext",
+    "module": "nodenext",
+    "rewriteRelativeImportExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+
+    // Custom
+
+    "types": ["node"],
+    "skipLibCheck": true,
+    "strict": true,
+  }
+}
+```
+
+
 
 ## OpenRouter & Cortecs Calls
 
@@ -59,6 +109,8 @@ const decision = await cortecs.post('systemone', {
 ```
 
 ## Console Output
+
+
 
 ## Additional Packages Used
 

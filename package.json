@@ -1,0 +1,17 @@
+{
+  "name": "2026-Q4",
+  "private": true,
+  "license": "UNLICENSED",
+  "author": "Florian Rueberg",
+  "type": "module",
+  "workspaces": [
+    "btld-adversarial-agents"
+  ],
+  "devDependencies": {
+    "@dprint/bun": "^0.0.4",
+    "dprint": "^0.55.2"
+  },
+  "allowScripts": {
+    "dprint": true
+  }
+}
