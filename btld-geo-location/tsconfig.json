@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    // See: https://nodejs.org/api/typescript.html#type-stripping
+
+    "noEmit": true,
+    "target": "esnext",
+    "module": "nodenext",
+    "rewriteRelativeImportExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+
+    // Custom
+
+    "types": ["node"],
+    "skipLibCheck": true,
+    "strict": true,
+  }
+}

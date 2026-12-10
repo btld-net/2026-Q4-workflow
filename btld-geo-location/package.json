@@ -1,5 +1,5 @@
 {
-  "name": "btld-adversarial-agents",
+  "name": "btld-geo-location",
   "author": "Florian Rueberg",
   "license": "UNLICENSED",
   "publishConfig": {
@@ -10,17 +10,15 @@
   "engines": {
     "node": ">=22"
   },
-  "bin": "./dist/index.mjs",
-  "files": [
-    "dist/"
-  ],
   "scripts": {
-    "dev": "node index.ts",
-    "build": "tsdown index.ts",
-    "prepublishOnly": "npm run build"
+    "dev": "node selfstorage.ts"
   },
   "dependencies": {
-    "@earendil-works/pi-tui": "^1.8.0"
+    "apify-client": "^3.0.0",
+    "dotenv": "^18.0.10",
+    "es-toolkit": "^1.53.2",
+    "geolib": "^4.0.2",
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.11"

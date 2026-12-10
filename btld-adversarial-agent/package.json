@@ -1,0 +1,28 @@
+{
+  "name": "btld-adversarial-agent",
+  "author": "Florian Rueberg",
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "access": "public"
+  },
+  "version": "0.0.1",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": "./dist/index.mjs",
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "dev": "node index.ts",
+    "build": "tsdown index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@earendil-works/pi-tui": "^1.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}

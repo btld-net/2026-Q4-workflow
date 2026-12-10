@@ -5,7 +5,8 @@
   "author": "Florian Rueberg",
   "type": "module",
   "workspaces": [
-    "btld-adversarial-agents"
+    "btld-adversarial-agent",
+    "btld-geo-location"
   ],
   "devDependencies": {
     "@dprint/bun": "^0.0.4",
