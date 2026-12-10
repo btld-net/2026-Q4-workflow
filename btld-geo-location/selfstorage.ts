@@ -187,7 +187,11 @@ async function callModelScrapePrices(entry: Record<string, any>) {
       },
       function: ({ url, maxChars }) =>
         ky
-          .get(`https://r.jina.ai/${url}`, { timeout: 20_000 })
+          .get(`https://r.jina.ai/${url}`, {
+            timeout: 30_000,
+            retry: 3,
+            headers: { Authorization: `Bearer ${process.env.JINA_API_KEY}` },
+          })
           .text()
           .then((text) => text.slice(0, maxChars ?? FETCH_MAX_CHARS))
           .catch((err) => `Error: ${err.message}`),
