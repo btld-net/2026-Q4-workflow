@@ -21,7 +21,7 @@ import type { ChatCompletionMessageParam } from 'openai/resources';
 const FILE = 'selfstorage.yaml';
 const MODEL = 'deepseek/deepseek-v4.1-flash';
 
-const GOOGLE_MAPS_OPTIONS = {
+export const GOOGLE_MAPS_OPTIONS = {
   origin: { lat: 51.200841, lng: 6.782714 }, // Himmelgeister Strasse, Düsseldorf
   limitPerSearch: 500,
   limitUsd: 2,
@@ -62,14 +62,14 @@ function prompt(entry: Record<string, any>, website: string): ChatCompletionMess
         {"period":"month","vat_excluded":false,"prices":[{"sqm":2.5,"price":59,"teaser_price":1,"teaser_months":1,"comment":""}],"note":""}
 
         Rules:
-- "period": billing cycle of the extracted prices: "month", "4weeks", or "week". Do NOT convert weekly or 4-week prices yourself — report the raw numbers as shown on the site.
-- "vat_excluded": true only if prices are explicitly net/exkl. MwSt., otherwise false.
-- "price": the REGULAR ongoing EUR rate (after any temporary promo ends). Skip units with no concrete price. Do NOT attach generic "ab X €" starting prices to unrelated sizes.
-- "teaser_price" & "teaser_months": ONLY for temporary promos ("Lockangebot", e.g. "1 € im 1. Monat" or "50% in den ersten 2 Monaten"). Always ensure teaser_price < price, and convert weeks to months (e.g. 8 weeks = 2). If only a temporary discounted price is shown and the regular price is unknown, set price: null and put the discounted rate in teaser_price. Otherwise both must be null.
-- "sqm": floor area in m². If LxW dimensions are given, use LxW. Only if volume (m³) is given without floor area, use m³ / 2. For size ranges with a starting price (e.g. "8–60 m² ab 130 €"), use the lower bound (8).
-- Deduplicate identical (sqm, price) pairs. Keep "comment" under 60 chars and specific to that unit only (never repeat the full price table).
-- If no unit prices are found, return {"period":"month","vat_excluded":false,"prices":[],"note":"short reason"}.
-- Tool budget: max 6 tool calls total. Never invent/guess URLs, query params, or /api/ endpoints — only fetch URLs seen in the page or search results, and never use archive.org, r.jina.ai, or proxy URLs. Only pass uncapped: true if the previous fetch ended with [TRUNCATED]. If prices are behind an interactive booking widget or not public, stop early and return prices: [].
+        - "period": billing cycle of the extracted prices: "month", "4weeks", or "week". Do NOT convert weekly or 4-week prices yourself — report the raw numbers as shown on the site.
+        - "vat_excluded": true only if prices are explicitly net/exkl. MwSt., otherwise false.
+        - "price": the REGULAR ongoing EUR rate (after any temporary promo ends). Skip units with no concrete price. Do NOT attach generic "ab X €" starting prices to unrelated sizes.
+        - "teaser_price" & "teaser_months": ONLY for temporary promos ("Lockangebot", e.g. "1 € im 1. Monat" or "50% in den ersten 2 Monaten"). Always ensure teaser_price < price, and convert weeks to months (e.g. 8 weeks = 2). If only a temporary discounted price is shown and the regular price is unknown, set price: null and put the discounted rate in teaser_price. Otherwise both must be null.
+        - "sqm": floor area in m². If LxW dimensions are given, use LxW. Only if volume (m³) is given without floor area, use m³ / 2. For size ranges with a starting price (e.g. "8–60 m² ab 130 €"), use the lower bound (8).
+        - Deduplicate identical (sqm, price) pairs. Keep "comment" under 60 chars and specific to that unit only (never repeat the full price table).
+        - If no unit prices are found, return {"period":"month","vat_excluded":false,"prices":[],"note":"short reason"}.
+        - Tool budget: max 6 tool calls total. Never invent/guess URLs, query params, or /api/ endpoints — only fetch URLs seen in the page or search results, and never use archive.org, r.jina.ai, or proxy URLs. Only pass uncapped: true if the previous fetch ended with [TRUNCATED]. If prices are behind an interactive booking widget or not public, stop early and return prices: [].
       `,
     },
     {
@@ -88,7 +88,7 @@ function prompt(entry: Record<string, any>, website: string): ChatCompletionMess
   ];
 }
 
-async function callGoogleMaps(client: ApifyClient, options: typeof GOOGLE_MAPS_OPTIONS) {
+export async function callGoogleMaps(client: ApifyClient, options: typeof GOOGLE_MAPS_OPTIONS) {
   const run = await client.actor('nwua9Gu5YrADL7ZDj').call(
     {
       searchStringsArray: options.keywords,
@@ -134,7 +134,7 @@ async function callGoogleMaps(client: ApifyClient, options: typeof GOOGLE_MAPS_O
   return uniqBy(sortBy(results, [(p) => p.distance]), (p) => p.url);
 }
 
-const TOOL_SEARCH: RunnableToolFunction<{ q: string } & Partial<typeof SEARCH_DEFAULTS>> = {
+export const TOOL_SEARCH = {
   type: 'function',
   function: {
     name: 'search_pages',
@@ -183,9 +183,9 @@ const TOOL_SEARCH: RunnableToolFunction<{ q: string } & Partial<typeof SEARCH_DE
       { getCacheKey: (json) => JSON.stringify({ ...SEARCH_DEFAULTS, ...json }) },
     ),
   },
-};
+} satisfies RunnableToolFunction<{ q: string } & Partial<typeof SEARCH_DEFAULTS>>;
 
-const TOOL_FETCH = {
+export const TOOL_FETCH = {
   type: 'function',
   function: {
     name: 'fetch_page',
@@ -231,7 +231,7 @@ function parseJsonLoose<T>(raw: string): T {
   return JSON.parse(raw.slice(start, end + 1)) as T;
 }
 
-async function callScrapingModelForJson(messages: ChatCompletionMessageParam[]) {
+export async function callScrapingModelForJson(messages: ChatCompletionMessageParam[]) {
   try {
     const runner = openrouter.chat.completions
       .runTools(
