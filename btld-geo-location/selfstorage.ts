@@ -8,6 +8,7 @@ import ky from 'ky';
 import OpenAI from 'openai';
 import type { RunnableToolFunction } from 'openai/lib/RunnableFunction';
 import pLimit from 'p-limit';
+import type { ChatCompletionMessageParam } from 'openai/resources';
 
 /*
  curl -G "https://nominatim.openstreetmap.org/search" \
@@ -63,12 +64,40 @@ const limited = (entry: Record<string, any>) =>
   limit(async () => {
     if (entry.scrapePrices) return;
     console.log(`\n\n=== ${entry.title} (${entry.city ?? entry.address}) ===`);
-    entry.scrapePrices = await callModelScrapePrices(entry);
+    entry.scrapePrices = await callScrapingModelForJson(prompt(entry));
     writeFileSync(FILE, stringify(content, { blockQuote: 'literal' }));
     console.log(total());
   });
 
 await Promise.all(content.map(limited));
+
+function prompt(entry: Record<string, any>): ChatCompletionMessageParam[] {
+  return [
+    {
+      role: 'system',
+      content: `
+        Find self-storage unit sizes and monthly EUR prices for this location.
+        Fetch the website first; use search_pages if needed.
+        End with a single JSON object:
+        {"prices":[{"sqm":2.5,"price":59,"teaser_price":1,"teaser_months":1,"comment":"..."}],"note":"..."}
+        using numbers (or null) for sqm, price, teaser_price, and teaser_months.
+        If a size is only given in cubic meters (m³), give aprox sqm value assuming a 2 m room height (m³ / 2) and note the original m³ in "comment".
+        "price" is always the ongoing monthly EUR rate (if a discount is permanent, put the discounted rate in "price" and null for teaser_*).
+        Only if a promo is temporary ("Lockangebot", e.g. "1 € im 1. Monat") and increases after a few months, put the initial rate in "teaser_price", duration in "teaser_months", and eventual rate in "price".
+        If no prices are found, return {"prices":[],"note":"short reason why"}.
+      `,
+    },
+    {
+      role: 'user',
+      content: JSON.stringify({
+        title: entry.title,
+        address: entry.address,
+        city: entry.city,
+        website: entry.website,
+      }),
+    },
+  ];
+}
 
 async function callGoogleMaps(client: ApifyClient, options: typeof GOOGLE_MAPS_OPTIONS) {
   const run = await client.actor('nwua9Gu5YrADL7ZDj').call(
@@ -116,7 +145,7 @@ async function callGoogleMaps(client: ApifyClient, options: typeof GOOGLE_MAPS_O
   return uniqBy(sortBy(results, [(p) => p.distance]), (p) => p.url);
 }
 
-async function callModelScrapePrices(entry: Record<string, any>) {
+async function callScrapingModelForJson(messages: ChatCompletionMessageParam[]) {
   const TOOL_SEARCH: RunnableToolFunction<{ q: string } & Partial<typeof SEARCH_DEFAULTS>> = {
     type: 'function',
     function: {
@@ -210,31 +239,7 @@ async function callModelScrapePrices(entry: Record<string, any>) {
         model: MODEL,
         stream: true,
         tools: [TOOL_SEARCH, TOOL_FETCH],
-        messages: [
-          {
-            role: 'system',
-            content: `
-              Find self-storage unit sizes and monthly EUR prices for this location.
-              Fetch the website first; use search_pages if needed.
-              End with a single JSON object: {"prices":[{"size":"...","price":"...","comment":"..."}],"note":"..."}
-              using strings for size (e.g. "2 m²" or "10 m³"),
-              price (e.g. "49 €/Monat" or "auf Anfrage"),
-              and comment (promos, conditions, availability, or notes).
-              If no prices are found, return {"prices":[],"note":"short reason why"}.
-              Explicitly warn in "comment" and "note" if prices are temporary "Lockangebote" (e.g. "1 € ersten Monat", 
-              "50% Rabatt") that increase significantly afterward, and include the regular price if available.
-            `,
-          },
-          {
-            role: 'user',
-            content: JSON.stringify({
-              title: entry.title,
-              address: entry.address,
-              city: entry.city,
-              website: entry.website,
-            }),
-          },
-        ],
+        messages,
       })
       .on('functionToolCall', (call) => console.log(`\n  -> ${call.name}(${call.arguments})`))
       .on('content', (delta) => process.stdout.write(delta))

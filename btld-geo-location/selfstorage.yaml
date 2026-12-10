@@ -90,6 +90,76 @@
     - day: Mittwoch
       hours: 08:00 to 18:00
   distance: 1.51
+  scrapePrices:
+    prices:
+      - comment: Price is per 4 weeks.
+        price: 21.75
+        sqm: 1
+      - comment: Price is per 4 weeks.
+        price: 28.28
+        sqm: 2
+      - comment: Price is per 4 weeks.
+        price: 36.98
+        sqm: 3
+      - comment: Price is per 4 weeks.
+        price: 43.5
+        sqm: 4
+      - comment: Price is per 4 weeks.
+        price: 50.44
+        sqm: 5
+      - comment: Price is per 4 weeks.
+        price: 54.79
+        sqm: 6
+      - comment: Price is per 4 weeks.
+        price: 76.54
+        sqm: 7
+      - comment: Price is per 4 weeks.
+        price: 93.94
+        sqm: 8
+      - comment: Price is per 4 weeks.
+        price: 93.94
+        sqm: 9
+      - comment: Price is per 4 weeks.
+        price: 102.64
+        sqm: 10
+      - comment: Price is per 4 weeks.
+        price: 111.34
+        sqm: 11
+      - comment: Price is per 4 weeks.
+        price: 120.04
+        sqm: 12
+      - comment: Price is per 4 weeks.
+        price: 137.44
+        sqm: 13
+      - comment: Price is per 4 weeks.
+        price: 146.14
+        sqm: 14
+      - comment: Price is per 4 weeks.
+        price: 154.84
+        sqm: 15
+      - comment: Price is per 4 weeks.
+        price: 163.54
+        sqm: 16
+      - comment: Price is per 4 weeks.
+        price: 172.24
+        sqm: 17
+      - comment: Price is per 4 weeks.
+        price: 180.94
+        sqm: 18
+      - comment: Price is per 4 weeks.
+        price: 189.64
+        sqm: 19
+      - comment: Price is per 4 weeks.
+        price: 198.34
+        sqm: 20
+      - comment: Price is per 4 weeks.
+        price: 220.09
+        sqm: 25
+      - comment: Price is per 4 weeks.
+        price: 241.84
+        sqm: 30
+    note: The prices listed are for a 4-week period and include a 50% new customer
+      discount. The original prices are not shown.
 - title: Lagergut GmbH - Lager und Aktenlagerung in Düsseldorf
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLd4gJfhIt7UwO_yUj_M-HBNTDVSy0v_bEsAnaRQ9BRfX0h3hYVycPV4LBuWHRefYCewFDL22HjpDEUvF84-Um9ACzAuxtJqWkx5GwINOZIvlPjCrdtr-ua8fMcqmWpskliNLh3Q=w408-h306-k-no
   address: Heerstraße 105, 40227 Düsseldorf, Deutschland
@@ -128,6 +198,11 @@
     - day: Mittwoch
       hours: 08:00 to 17:00
   distance: 2.44
+  scrapePrices:
+    prices: []
+    note: Specific prices for storage unit sizes are not listed on the website. A
+      promotional offer is mentioned, but details on regular pricing are
+      unavailable.
 - title: BOXIE24 Lagerraum Düsseldorf-Zentrum | Self Storage
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLf-2KfBQJjECDeTA1Z_EW4SrvoUUWhnTr7_jWoZIt5uxL165on1FMKnexRsU5lBra7lkImQWf50-koeRWO8GvY4WEyid2EzqUSET9lyaqNsEfg-QaAWqVgfI4Hc3R_9Bu85wW5q7A=w408-h306-k-no
   address: Breite Str. 3, 40213 Düsseldorf, Deutschland
@@ -251,6 +326,31 @@
       - day: Mittwoch
         hours: 07:00–21:00
   distance: 3.07
+  scrapePrices:
+    prices:
+      - sqm: 4.5
+        price: 147
+        comment: Am beliebtesten
+      - sqm: 1.5
+        price: 75
+        teaser_price: 1
+        teaser_months: 1
+        comment: Am beliebtesten
+      - sqm: 7.5
+        price: 197
+        teaser_price: 1
+        teaser_months: 1
+        comment: Online-Angebot, Am beliebtesten
+      - sqm: 3
+        price: 132
+        teaser_price: 1
+        teaser_months: 1
+      - sqm: 12
+        price: 225
+        teaser_price: 1
+        teaser_months: 1
+        comment: Sonderpreis
+    note: Prices are approximate and may vary.
 - title: Lager King Düsseldorf GmbH
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfbZqss3YsvdTQXD0Hgd9zuv5hyU7mOERXNpW0dTyXMUX3jaRVdjWTlG6Lqn7V4Wj0HU4O_UAl6bc-b5lti_GimWlqZ8l-lGBV3ANwp_JAP_1GYBzdZDilncYh0GK9w1Ea_fnE=w408-h294-k-no
   address: Fringsstraße 13, 40221 Düsseldorf, Deutschland
@@ -451,6 +551,22 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 5.17
+  scrapePrices:
+    prices:
+      - sqm: 28
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: Starting from 215€ / 4 weeks. First month free for some units.
+      - sqm: 56
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: Starting from 215€ / 4 weeks. First month free for some units.
+    note: Prices are listed per 4 weeks. Specific monthly prices and exact sqm
+      prices are not available. Some units are currently unavailable or have
+      limited availability. A 'Winteraktion' offers the first month free for
+      certain units.
 - title: Sirius Office Center Neuss
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLd7RRp7M6U_JcqQO4t9_kCuyZUmolwwlHPfcrFi9cAdDur6wUUoif8IdaBx2GJ10lfrJ4d5Rs-BZe57bpQRzZc1XHahSCIUrSfh2IBbj8iBq4R9YhADIkK-tPJlB-_45GcGNobw=w408-h271-k-no
   address: Stresemannallee 4B, 41460 Neuss, Deutschland
@@ -527,6 +643,14 @@
     - day: Mittwoch
       hours: 09:00 to 18:00
   distance: 5.49
+  scrapePrices:
+    prices:
+      - comment: Discounted price for the first 2 months.
+        price: 39.5
+        sqm: 4
+        teaser_months: 2
+        teaser_price: 79
+    note: Only one size (4 sqm) is listed with a price.
 - title: mylager | Self Storage | Düsseldorf
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLd4e9G2uNvGftT7EfZAgLHrA27BM9zR5IIDEG1cH7C3h_RRHH3djoIXIXe_FQIYynXmYG8gw8k4F_lzoX6oLl-og86dN97glQ88VDIyQX-vmoomU3QQqoe1PSZEPs_qibvd0Qdb=w408-h242-k-no
   address: Sirius Facilities, Am Trippelsberg 92/C/O, 40589 Düsseldorf, Deutschland
@@ -565,6 +689,136 @@
     - day: Mittwoch
       hours: 09:00 to 18:00
   distance: 5.54
+  scrapePrices:
+    prices:
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 57
+        sqm: 4
+        teaser_months: 2
+        teaser_price: 114
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 66
+        sqm: 4.5
+        teaser_months: 2
+        teaser_price: 132
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 69
+        sqm: 5
+        teaser_months: 2
+        teaser_price: 138
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 72
+        sqm: 5.5
+        teaser_months: 2
+        teaser_price: 144
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 75
+        sqm: 6
+        teaser_months: 2
+        teaser_price: 150
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 78
+        sqm: 6.5
+        teaser_months: 2
+        teaser_price: 156
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 96
+        sqm: 8
+        teaser_months: 2
+        teaser_price: 192
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 102
+        sqm: 9.5
+        teaser_months: 2
+        teaser_price: 204
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 108
+        sqm: 10
+        teaser_months: 2
+        teaser_price: 216
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 111
+        sqm: 10.5
+        teaser_months: 2
+        teaser_price: 222
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 114
+        sqm: 11
+        teaser_months: 2
+        teaser_price: 228
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 117
+        sqm: 11.5
+        teaser_months: 2
+        teaser_price: 234
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 120
+        sqm: 12
+        teaser_months: 2
+        teaser_price: 240
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 123
+        sqm: 12.5
+        teaser_months: 2
+        teaser_price: 246
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 135
+        sqm: 14.5
+        teaser_months: 2
+        teaser_price: 270
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 138
+        sqm: 15
+        teaser_months: 2
+        teaser_price: 276
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 150
+        sqm: 17
+        teaser_months: 2
+        teaser_price: 300
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 159
+        sqm: 18.5
+        teaser_months: 2
+        teaser_price: 318
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 165
+        sqm: 19.5
+        teaser_months: 2
+        teaser_price: 330
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 174
+        sqm: 21
+        teaser_months: 2
+        teaser_price: 348
+      - comment: "Offer: 50% off for the first 2 months. The prices shown are the
+          discounted prices."
+        price: 49.5
+        sqm: 15
+        teaser_months: 2
+        teaser_price: 99
+    note: The prices listed include a 50% discount for the first 2 months. The
+      prices shown are the discounted prices.
 - title: Sirius Business Park Düsseldorf-Süd
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcHnqwc-gggIpZ8kULw7ROWlqQMdWneujPR4IZ2_53o3Hn8OB6wLDf9EdWTQma0nYrnR_htI0fVJI2_kUneLg08fd-Er-vY8qulN2lmwSUxnY5O7EA1k-HyvCf9Nlsd8bhuTMQNcA=w427-h240-k-no
   address: Reisholzer Werftstraße 76, 40589 Düsseldorf, Deutschland
@@ -765,6 +1019,106 @@
       - day: Mittwoch
         hours: 06:00–20:00
   distance: 6.2
+  scrapePrices:
+    prices:
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 33
+        sqm: 1
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 42
+        sqm: 2
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 39
+        sqm: 1.5
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 55
+        sqm: 3
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 75
+        sqm: 4
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 89
+        sqm: 5
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 112
+        sqm: 6
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 129
+        sqm: 8
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 169
+        sqm: 10
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 179
+        sqm: 11
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 219
+        sqm: 12
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 229
+        sqm: 14
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 245
+        sqm: 15
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 255
+        sqm: 16
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 265
+        sqm: 17
+        teaser_months: null
+        teaser_price: null
+      - comment: The listed prices are for private customers. For commercial rentals,
+          VAT will be added.
+        price: 319
+        sqm: 21
+        teaser_months: null
+        teaser_price: null
+    note: Prices do not include contents insurance or a security lock. For
+      commercial rentals, VAT is added.
 - title: Lagermeile
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=e4c_n3yP5MysrHtTozHxRQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=230.09747&pitch=0&thumbfov=100
   address: Dreikönigenstraße 10, 41464 Neuss, Deutschland
@@ -803,6 +1157,40 @@
     - day: Mittwoch
       hours: 06:00 to 22:00
   distance: 6.7
+  scrapePrices:
+    prices:
+      - sqm: 0.5
+        price: 29
+        teaser_price: null
+        teaser_months: null
+        comment: 1 m³
+      - sqm: 1
+        price: 49
+        teaser_price: null
+        teaser_months: null
+        comment: 2 m³
+      - sqm: 2
+        price: 69
+        teaser_price: null
+        teaser_months: null
+        comment: 4 m³
+      - sqm: 2.5
+        price: 79
+        teaser_price: null
+        teaser_months: null
+        comment: 5 m³
+      - sqm: 3.75
+        price: 109
+        teaser_price: null
+        teaser_months: null
+        comment: 7.5 m³
+      - sqm: 5
+        price: 139
+        teaser_price: null
+        teaser_months: null
+        comment: 10 m³
+    note: Sizes are listed in cubic meters (m³). sqm is calculated assuming a 2m
+      room height (m³ / 2).
 - title: Bigbox9
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=umzmJjO1_5opRZrGEhGxbQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=43.70959&pitch=0&thumbfov=100
   address: Am Kuckhofer Feld 8, 41470 Neuss, Deutschland
@@ -820,6 +1208,10 @@
   reviewsCount: null
   openingHours: []
   distance: 6.82
+  scrapePrices:
+    prices: []
+    note: No direct prices found for Bigbox9 Neuss. Information is for Blaue Boxen
+      Self Storage locations near Neuss.
 - title: MEGA Mietpark Dormagen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLf1HB8EhcBY-4D3H7sRElNerzph1D9SlI1GpEoNPg_9MzZvh7yP_qfCjkjUOIHIASFnXMyhycPbmXAdIwo4sKQrmWYx-EHPNMzwiggFKjQmYO0Qovl9pJ1_bPtrjONS14Fd6A1Rt7KtawA=w426-h240-k-no
   address: Düsseldorfer Str. 122, 41541 Dormagen, Deutschland
@@ -1006,6 +1398,29 @@
     - day: Mittwoch
       hours: 08:00 to 17:00
   distance: 9.66
+  scrapePrices:
+    prices:
+      - sqm: 2.5
+        price: 45.78
+        comment: Based on 1-5 m³
+      - sqm: 7.5
+        price: 107.1
+        comment: Based on 6-10 m³
+      - sqm: 13
+        price: 196.5
+        comment: Based on 11-15 m³
+      - sqm: 18
+        price: 285.55
+        comment: Based on 16-20 m³
+      - sqm: 23
+        price: 375
+        comment: Based on 21-25 m³
+      - sqm: 38
+        price: 464
+        comment: Based on 26-50 m³
+    note: Prices are per month, converted from 'per 4 weeks'. Specific sqm prices
+      are not listed, only volume-based prices (m³). The conversion to sqm
+      assumes an average room height of 2m for the volume ranges provided.
 - title: MM-SelfStorage e.K.
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLexLIhLeW88Z1B0L-RE2q9JLoX1Mtw1zSGrdNeVffrEswyePyzJean-2ofDJFc4wbGQNgDpCryzNbksAK9Fyga9-yRZk9OI9nI9IAFN0M6FC624XCKgDKg3Up_H_Oyfp6EVYfRrmvWpDvmC=w408-h306-k-no
   address: Mündelheimer Weg 11, 40472 Düsseldorf, Deutschland
@@ -1082,6 +1497,41 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 10.14
+  scrapePrices:
+    prices:
+      - sqm: 28
+        price: 215
+        teaser_price: null
+        teaser_months: null
+        comment: Price is per 4 weeks, may not include utilities. First rent free
+          promotion active.
+      - sqm: 40
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: Price not explicitly stated, only size. First rent free promotion
+          active.
+      - sqm: 42
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: Price not explicitly stated, only size. First rent free promotion
+          active.
+      - sqm: 56
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: Price not explicitly stated, only size. First rent free promotion
+          active.
+      - sqm: 56
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: Price not explicitly stated, only size. First rent free promotion
+          active.
+    note: Prices are listed as 'per 4 weeks' and may require additional utility
+      costs. Some units have a 'first rent free' promotion. More detailed
+      pricing information is needed for a complete analysis.
 - title: SaveSpace Selfstorage Lagerraum Düsseldorf
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdubsNl23DN5i90Ps7vLFGlafrAumLFTSs8CUJbgy1PjA7lORd5hR5RmCChtjfNsQPg190NEd7je-otbVzfHb8Lul0NGvuw4unfCKhLIZGu5-PCr0Q-nQ08wDIMMR4R3sEHJQG5lk7jlOI=w428-h240-k-no
   address: null
@@ -1138,6 +1588,19 @@
   reviewsCount: null
   openingHours: []
   distance: 10.59
+  scrapePrices:
+    prices:
+      - comment: "Original size in m³: 123.5"
+        sqm: 14.35
+        price: 232.65
+      - comment: "Original size in m³: 105.7"
+        sqm: 12.6
+        price: 211.23
+      - comment: "Original size in m³: 153.5"
+        sqm: 16.1
+        price: 269.54
+    note: Pricing is dependent on the contract duration. Contact provider for
+      details.
 - title: Storebox - Dein Lager nebenan
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLekI4KWD7rY5_u6Pphsxp6lEI2BtqhUGr66-DwxqikKbrpgC8L5Z8mfwLFZFPCqtLYN_czqTzHjjxCi80Jb73T_XbyB12FKI7fSEFFc-WGf774qIANN8UK_QyOkRtjkB1r7rCHf=w408-h272-k-no
   address: Richrather Str. 49, 40723 Hilden, Deutschland
@@ -1176,6 +1639,81 @@
     - day: Mittwoch
       hours: 07:00 to 21:30
   distance: 11.63
+  scrapePrices:
+    prices:
+      - comment: "L: 1.2 m B: 1 m H: 2.5 m"
+        sqm: 1.2
+        price: 42
+      - comment: "L: 1.2 m B: 1.2 m H: 2.5 m"
+        sqm: 1.4
+        price: 48
+      - comment: "L: 1.2 m B: 1.2 m H: 2.5 m"
+        sqm: 1.4
+        price: 48
+      - comment: "L: 1.2 m B: 1.2 m H: 2.5 m"
+        sqm: 1.4
+        price: 48
+      - comment: "L: 1.5 m B: 1 m H: 2.5 m"
+        sqm: 1.5
+        price: 51
+      - comment: "L: 1.5 m B: 1 m H: 2.5 m"
+        sqm: 1.5
+        price: 51
+      - comment: "L: 1.5 m B: 1.1 m H: 2.5 m"
+        sqm: 1.7
+        price: 57
+      - comment: "L: 1.5 m B: 1.1 m H: 2.5 m"
+        sqm: 1.7
+        price: 57
+      - comment: "L: 1.4 m B: 1.2 m H: 2.5 m"
+        sqm: 1.7
+        price: 57
+      - comment: "L: 1.4 m B: 1.2 m H: 2.5 m"
+        sqm: 1.7
+        price: 57
+      - comment: "L: 1.6 m B: 1.2 m H: 2.5 m"
+        sqm: 1.9
+        price: 63
+      - comment: "L: 1.5 m B: 1.3 m H: 2.3 m"
+        sqm: 2
+        price: 66
+      - comment: "L: 1.8 m B: 1.2 m H: 2.3 m"
+        sqm: 2.1
+        price: 68
+      - comment: "L: 2 m B: 1.2 m H: 2.5 m"
+        sqm: 2.3
+        price: 74
+      - comment: "L: 2 m B: 1.2 m H: 2.5 m"
+        sqm: 2.4
+        price: 76
+      - comment: "L: 1.7 m B: 1.6 m H: 2.3 m"
+        sqm: 2.7
+        price: 84
+      - comment: "L: 1.8 m B: 1.5 m H: 2.3 m"
+        sqm: 2.7
+        price: 84
+      - comment: "L: 2.7 m B: 1 m H: 2.5 m"
+        sqm: 2.7
+        price: 84
+      - comment: "L: 2.7 m B: 1.1 m H: 2.5 m"
+        sqm: 3.1
+        price: 94
+      - comment: "L: 2.7 m B: 1.2 m H: 2.5 m"
+        sqm: 3.2
+        price: 96
+      - comment: "L: 3.6 m B: 1.6 m H: 2.3 m"
+        sqm: 5.6
+        price: 151
+      - comment: "L: 3.6 m B: 1.6 m H: 2.3 m"
+        sqm: 5.9
+        price: 156
+      - comment: "L: 5.6 m B: 1.6 m H: 2.9 m"
+        sqm: 8.8
+        price: 211
+      - comment: "L: 5.2 m B: 1.9 m H: 2.9 m"
+        sqm: 9.7
+        price: 225
+    note: ""
 - title: Itterpark Hilden
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeeZyQ-ftuLFekaaKZL5YXwozDxWwQN2GZoITrFVRh76TDAT6f5V7iAUJeus0fYiW4OKDXo45IMwIbAZiTkQK1nEklJ2bL2bkV83rOaBwv-UIzjN8ub9GIL9bCM5S3ZWvnhINI=w408-h272-k-no
   address: Itterpark 1-12, 40724 Hilden, Deutschland
@@ -1381,6 +1919,9 @@
     - day: Mittwoch
       hours: 08:00 to 17:00
   distance: 13.73
+  scrapePrices:
+    prices: []
+    note: No prices were found for megabuilding GmbH & Co. KG.
 - title: CleverBox24
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLea1wA7hnbOKryd4kBT_6fTM_tiSpUZ2rPbQmXVzPYy-VDYaedLX9fMz88QDPxxXmPxHP2LUf5w8GogV_71PqxdLPYl12Gak7XzIhCEd1_YatvMCUoTYNOpnLHgTXT7Z71iAcKkN-e4HFGH=w408-h544-k-no
   address: Lise-Meitner-Straße 9, 40764 Langenfeld (Rheinland), Deutschland
@@ -1550,6 +2091,83 @@
       - day: Mittwoch
         hours: 06:00–22:00
   distance: 17.47
+  scrapePrices:
+    prices:
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 3.1
+        sqm: 1.55
+        price: 29.9
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 8.1
+        sqm: 4.05
+        price: 64.9
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 11.2
+        sqm: 5.6
+        price: 87.9
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 14.3
+        sqm: 7.15
+        price: 99.9
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 16.3
+        sqm: 8.15
+        price: 109.9
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 19
+        sqm: 9.5
+        price: 129.9
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 22
+        sqm: 11
+        price: 144.9
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 25
+        sqm: 12.5
+        price: 159
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 28.9
+        sqm: 14.45
+        price: 169
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 31.3
+        sqm: 15.65
+        price: 179
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 34.3
+        sqm: 17.15
+        price: 199
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 37
+        sqm: 18.5
+        price: 209
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 40.7
+        sqm: 20.35
+        price: 239
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 43.4
+        sqm: 21.7
+        price: 249
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 47.5
+        sqm: 23.75
+        price: 279
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 50.6
+        sqm: 25.3
+        price: 299
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 55.5
+        sqm: 27.75
+        price: 329
+      - comment: Based on a room height of 2m, the sqm is m³/2. Original size in m³.
+        m3: 56.8
+        sqm: 28.4
+        price: 329
+    note: The prices are listed in cubic meters (m³). I have converted them to
+      square meters (sqm) by assuming a room height of 2 meters (m³ / 2). The
+      original m³ value is included in the 'comment' field for each entry.
 - title: Lagermeile Solingen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfpMe-MwaUD7oC5E0i7BUA97ABywwqrxcKfa-yjZhBOoKZmXfnP6nNqR-bldYV9wJE1G3cGSWyaI5h3eC_SsaHF5xGeSR3iF_ZU41Q_3kSRqPsCpVagUomp3AZspmJBFZomXCqUKA=w408-h306-k-no
   address: Merscheider Busch 21A, 42699 Solingen, Deutschland
@@ -1642,6 +2260,120 @@
       - day: Mittwoch
         hours: 06:00–23:00
   distance: 17.94
+  scrapePrices:
+    prices:
+      - sqm: 0.5
+        price: 5.5
+        teaser_price: null
+        teaser_months: null
+        comment: 0.75 m³
+      - sqm: 1
+        price: 9.5
+        teaser_price: null
+        teaser_months: null
+        comment: 2.99 m³
+      - sqm: 2
+        price: 12.5
+        teaser_price: null
+        teaser_months: null
+        comment: 5.98 m³
+      - sqm: 3
+        price: 20.25
+        teaser_price: null
+        teaser_months: null
+        comment: 8.97 m³
+      - sqm: 4
+        price: 24
+        teaser_price: null
+        teaser_months: null
+        comment: 11.96 m³
+      - sqm: 5
+        price: 28.75
+        teaser_price: null
+        teaser_months: null
+        comment: 14.95 m³
+      - sqm: 6
+        price: 32
+        teaser_price: null
+        teaser_months: null
+        comment: 17.94 m³
+      - sqm: 7
+        price: 35
+        teaser_price: null
+        teaser_months: null
+        comment: 20.93 m³
+      - sqm: 8
+        price: 38
+        teaser_price: null
+        teaser_months: null
+        comment: 23.92 m³
+      - sqm: 9
+        price: 40
+        teaser_price: null
+        teaser_months: null
+        comment: 26.91 m³
+      - sqm: 10
+        price: 42.5
+        teaser_price: null
+        teaser_months: null
+        comment: 29.90 m³
+      - sqm: 11
+        price: 47
+        teaser_price: null
+        teaser_months: null
+        comment: 32.89 m³
+      - sqm: 12
+        price: 48.75
+        teaser_price: null
+        teaser_months: null
+        comment: 35.88 m³
+      - sqm: 13
+        price: 51.5
+        teaser_price: null
+        teaser_months: null
+        comment: 38.87 m³
+      - sqm: 14
+        price: 54
+        teaser_price: null
+        teaser_months: null
+        comment: 41.86 m³
+      - sqm: 15
+        price: 55.5
+        teaser_price: null
+        teaser_months: null
+        comment: 44.85 m³
+      - sqm: 16
+        price: 58.5
+        teaser_price: null
+        teaser_months: null
+        comment: 47.84 m³
+      - sqm: 17
+        price: 64
+        teaser_price: null
+        teaser_months: null
+        comment: 50.83 m³
+      - sqm: 18
+        price: 65
+        teaser_price: null
+        teaser_months: null
+        comment: 53.82 m³
+      - sqm: 20
+        price: 76
+        teaser_price: null
+        teaser_months: null
+        comment: 59.80 m³
+      - sqm: 25
+        price: 92
+        teaser_price: null
+        teaser_months: null
+        comment: 74.75 m³
+      - sqm: 30
+        price: 106
+        teaser_price: null
+        teaser_months: null
+        comment: 89.70 m³
+    note: Prices are listed per week. The following are the prices per month,
+      assuming 4 weeks per month. Larger units available on request.
 - title: Lager - Janes & Zunke Grundstücksverwaltungs GmbH & Co KG
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdhMw3FDIKqJnJDqSCm-m3N0qDj6TXmBEKR86-S8wxeYcl2QTUpI8DqgUWCmti-6k8IwQH8Ech2sID77lmj6mrKF1P0LLPfQZ2_BBRpHN7jp8Svmqym7S4Ue5aQ995V_cpKTc7K=w408-h305-k-no
   address: Quarzstraße 8-12, 51371 Leverkusen, Deutschland
@@ -1796,6 +2528,37 @@
       - day: Mittwoch
         hours: 07:00–21:00
   distance: 19
+  scrapePrices:
+    prices:
+      - comment: This is a promotional price for the first month. The regular price is
+          €104.00.
+        price: 104
+        sqm: 3
+        teaser_months: 1
+        teaser_price: 1
+      - comment: This is a promotional price for the first month. The regular price is
+          €97.00.
+        price: 97
+        sqm: 4.5
+        teaser_months: 1
+        teaser_price: 1
+      - comment: null
+        price: 71
+        sqm: 1.5
+        teaser_price: null
+        teaser_months: null
+      - comment: This is a promotional price for the first month. The regular price is
+          €131.00.
+        price: 131
+        sqm: 6
+        teaser_months: 1
+        teaser_price: 1
+      - comment: This is a special offer price. The regular price is €137.00.
+        price: 137
+        sqm: 12
+        teaser_months: null
+        teaser_price: null
+    note: ""
 - title: LAGERBOX Krefeld
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeMb3Da6PqPzy_57Iu5MJJOPZCMHH1iAs80t-0EOHoegLJRAGbddO0UNOGQQszJevw_feNRQNuXgwhMv67Ntc9bw741WJuFN08vluMEmbShAadb6C1qQZ2dny3fMBVw4nXp-IhS=w408-h271-k-no
   address: Obergath 60, 47805 Krefeld, Deutschland
@@ -2059,6 +2822,40 @@
     - day: Mittwoch
       hours: 09:00 to 18:00
   distance: 20.88
+  scrapePrices:
+    prices:
+      - sqm: 1
+        price: 29
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 2
+        price: 49
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 4
+        price: 69
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 5
+        price: 79
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 7.5
+        price: 109
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 10
+        price: 139
+        teaser_price: null
+        teaser_months: null
+        comment: null
+    note: Prices are starting from the indicated amount per month. The website also
+      mentions a general starting price of 11.90 €/m².
 - title: Storage24
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdlIdZLnfVgmlNuKxvXAv1qpThSGdPxAAOGqZ1NCIBXNB8f3GRQetmvR1CZGO6D5Z6K-Ue1zYOAzxODPLLVQvPcwAXfc7RuV9Mmrusnvbe1Ru59o1WAsIau9SuELzbxhAPBwUM=w408-h272-k-no
   address: Haumannstraße 37, 42651 Solingen, Deutschland
@@ -2243,6 +3040,33 @@
       - day: Mittwoch
         hours: 07:00–22:00
   distance: 22
+  scrapePrices:
+    prices:
+      - sqm: 3
+        price: 39
+        comment: Außenbereich
+      - sqm: 3
+        price: 54
+        comment: Innenbereich
+      - sqm: 6
+        price: 74
+        comment: Außenbereich
+      - sqm: 6
+        price: 104
+        comment: Innenbereich
+      - sqm: 9
+        price: 109
+        comment: Außenbereich
+      - sqm: 9
+        price: 154
+        comment: Innenbereich
+      - sqm: 12
+        price: 144
+        comment: Außenbereich
+      - sqm: 12
+        price: 204
+        comment: Innenbereich
+    note: Prices for outdoor and indoor storage are listed separately.
 - title: redqube self storage GmbH
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLd6WNiyoX_40nrUz9RpXEEeD2p6Vrv7B8hwQgADyY3CeZPE-WoZrrFkl08SmIXDaKMFHA_41gEdCBzS71AnLbK4zqqU8hkNcgK_Tn8cVgEBMl2Rqn4GM51cakAIekB5QSWyaopm=w408-h272-k-no
   address: Im Gewerbegebiet Pesch 16a, 50767 Chorweiler, Deutschland
@@ -2281,6 +3105,27 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 22.39
+  scrapePrices:
+    prices:
+      - comment: 4 m² | 8,4 m³
+        price: 82.11
+        sqm: 4
+      - comment: 6 m² | 12,6 m³
+        price: 105.91
+        sqm: 6
+      - comment: 17 m² | 35,3 m³
+        price: 249.9
+        sqm: 17
+      - comment: 17 m² | 35,3 m³
+        price: 308.21
+        sqm: 17
+      - comment: 23 m² | 45,3 m³
+        price: 312.38
+        sqm: 23
+      - comment: 23 m² | 45,3 m³
+        price: 355.81
+        sqm: 23
+    note: ""
 - title: LAGERBOX Leverkusen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeHwRIC8ZudKaEi0ZO9iOUjSiBtxUgaz9A1Yfo2KNaJSbL8fb7XO7YoFSQXbzzEQB-YRy_JVsBwvUXfSi2BCDL-ol1yLPSFmVxHPhlaZHz0KSuyvIhE8A32ziE9t9EfffYQnxE_Jg=w426-h240-k-no
   address: Overfeldweg 57, 51371 Leverkusen, Deutschland
@@ -2571,6 +3416,57 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 24.5
+  scrapePrices:
+    prices:
+      - sqm: 2.2
+        price: 83
+        comment: Abteil 70
+      - sqm: 2.5
+        price: 90
+        comment: Abteil 21
+      - sqm: 3.9
+        price: 125
+        comment: Abteil 10
+      - sqm: 4
+        price: 127
+        comment: Abteil 24
+      - sqm: 4
+        price: 127
+        comment: Abteil 32
+      - sqm: 4
+        price: 127
+        comment: Abteil 38
+      - sqm: 4.8
+        price: 146
+        comment: Abteil 108
+      - sqm: 4.9
+        price: 149
+        comment: Abteil 57
+      - sqm: 5.5
+        price: 161
+        comment: Abteil 90
+      - sqm: 6.4
+        price: 179
+        comment: Abteil 39
+      - sqm: 6.4
+        price: 179
+        comment: Abteil 75
+      - sqm: 6.4
+        price: 179
+        comment: Abteil 80
+      - sqm: 6.6
+        price: 183
+        comment: Abteil 47
+      - sqm: 7
+        price: 190
+        comment: Abteil 12
+      - sqm: 9.1
+        price: 219
+        comment: Abteil 13
+      - sqm: 13
+        price: 279
+        comment: Abteil 4
+    note: ""
 - title: City Scheune - First Elephant Self Storage Wuppertal
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLe_wEWRpZL5JnpSDgwqBETLmSZ4CfKZgPyHNyC0ZrShsOMVNxv5rzA0Ol8UeisWpJyyn62wiU7CwROSwmAz_nflbN7sLHZvRnPf9jSTiUrEYOM0BatHQIwbkdn1Be_bK5WZXj0X=w408-h306-k-no
   address: Güterstraße 20 Zufahrt über, Quellenstraße, 42117 Wuppertal, Deutschland
@@ -2679,6 +3575,20 @@
       - day: Mittwoch
         hours: 24 Stunden geöffnet
   distance: 24.79
+  scrapePrices:
+    prices:
+      - sqm: 4.6
+        price: 79
+        teaser_price: null
+        teaser_months: null
+        comment: small compartment
+      - sqm: 13.9
+        price: 139
+        teaser_price: null
+        teaser_months: null
+        comment: large compartment
+    note: "Prices include 19% VAT. A deposit is required: 85 EUR for size S, 150 EUR
+      for size L."
 - title: Storebox - Dein Lager nebenan
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfH1VBiJXOJ5Qm6gbRcCRSymb2k8rbhfq_qmL5cWGg2G9c-PHk_Nc5EWTm5w8VUJ0j7lXu5qzi3FdGzCu_cRBwJXJgDdGmdQznC58MjRMaDSHBKPq2Tbs21ChqpFsjP5RfmqnlPrw=w408-h272-k-no
   address: Aachener Str. 121, 41061 Mönchengladbach, Deutschland
@@ -2787,6 +3697,14 @@
     - day: Mittwoch
       hours: 09:00 to 18:00
   distance: 25.19
+  scrapePrices:
+    prices:
+      - sqm: null
+        price: 99
+        teaser_price: null
+        teaser_months: null
+        comment: 15 m²
+    note: ""
 - title: LAGERCONTAINER - KÖLN
   imageUrl: null
   address: Venloer Str. 1303, 50829 Ehrenfeld, Deutschland
@@ -2819,6 +3737,19 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 25.26
+  scrapePrices:
+    prices:
+      - comment: The price is excluding 19% VAT.
+        price: 135
+        sqm: 14
+      - comment: The price is excluding 19% VAT.
+        price: 125
+        teaser_months: 6
+        teaser_price: 135
+        sqm: 14
+    note: The prices are for a 14 sqm container. The lower price of 125 EUR is for a
+      minimum rental period of 6 months. The standard price is between 135 EUR
+      and 146 EUR. A deposit of 150 EUR is required.
 - title: Shurgard Self Storage Mönchengladbach Nordpark
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLe-kd2Py0wBh8e2E2uwUaKNXSl8xJjBDUsjkdywFM05p2lQy3BIJxj8tBt0Sf4xPBk_Tkd-79l9J11S4ZyHFQMcgSVfhKb10IC6JhXvC5lGcoWonDdfVnvvRP5FdYVfhiIk4TY5=w408-h272-k-no
   address: Waldnieler Str. 52, 41068 Mönchengladbach, Deutschland
@@ -2873,6 +3804,35 @@
       - day: Mittwoch
         hours: 07:00–21:00
   distance: 25.26
+  scrapePrices:
+    prices:
+      - sqm: 22
+        price: 289
+        teaser_price: 1
+        teaser_months: 1
+        comment: Am beliebtesten
+      - sqm: 3
+        price: 89
+        teaser_price: null
+        teaser_months: null
+        comment: Am beliebtesten
+      - sqm: 14
+        price: 197
+        teaser_price: 1
+        teaser_months: 1
+        comment: Letzter Lagerraum, Am beliebtesten
+      - sqm: 1.5
+        price: 53
+        teaser_price: null
+        teaser_months: null
+        comment: Letzter Lagerraum
+      - sqm: 4.5
+        price: 82
+        teaser_price: null
+        teaser_months: null
+        comment: Letzter Lagerraum
+    note: The prices are for the Mönchengladbach Nordpark location. Some units are
+      marked as 'Am beliebtesten' or 'Letzter Lagerraum'.
 - title: LagerMeile
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcqdQjcTJrIraOGzgJSEl6GoCU49WIObRDUmX2Pv6OniMwfKuSSg2uvOJKOnLubRV2uDz6ZqBZELS0JkvLtsmfttweiUQLbarL1ACRUk_QR9Dj3sa0aug-3Mm7WAFeNwyWbLx3b=w408-h306-k-no
   address: Kölner Str. 15, 42119 Wuppertal, Deutschland
@@ -2949,6 +3909,76 @@
     - day: Mittwoch
       hours: 08:00 to 18:00
   distance: 25.76
+  scrapePrices:
+    prices:
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 16.97
+        sqm: 1
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 23.06
+        sqm: 2
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 32.19
+        sqm: 3
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 41.33
+        sqm: 4
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 45.67
+        sqm: 5
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 54.8
+        sqm: 6
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 63.95
+        sqm: 7
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 70.91
+        sqm: 8
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 80.04
+        sqm: 9
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 91.35
+        sqm: 10
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 98.74
+        sqm: 11
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 106.14
+        sqm: 12
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 120.06
+        sqm: 13
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 127.02
+        sqm: 14
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 134.42
+        sqm: 15
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 141.81
+        sqm: 16
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 149.21
+        sqm: 17
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 156.6
+        sqm: 18
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 165.73
+        sqm: 19
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 174.87
+        sqm: 20
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 208.8
+        sqm: 25
+      - comment: Prices are per 4 weeks. 50% new customer discount applied.
+        price: 243.17
+        sqm: 30
+    note: Prices are per 4 weeks and include a 50% new customer discount. For larger
+      units (>30m²), contact the provider for a custom quote.
 - title: Lagerraum365 Ossendorf
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLesBHA0B2Mf4ylicjxIv21mQlC0-O-i16K0cDMm40tPYnz3XGZJMTZjsKlj0ckXFMkY7dNsgQXu350NTZK7arI6M3QARfhe0zDy-nreAlXghDJtkDb6YEMcPWlP89WDwCvo7fA0=w408-h252-k-no
   address: Hugo-Eckener-Straße 33a, 50829 Ehrenfeld, Deutschland
@@ -2987,6 +4017,100 @@
     - day: Mittwoch
       hours: 10:00 to 18:00
   distance: 26.11
+  scrapePrices:
+    prices:
+      - comment: Rabatt maximal 6 Monate
+        price: 49
+        sqm: 1
+        teaser_months: 6
+        teaser_price: 57
+      - price: 69
+        sqm: 1.5
+      - comment: Rabatt maximal 6 Monate
+        price: 69
+        sqm: 1.75
+        teaser_months: 6
+        teaser_price: 77
+      - comment: Rabatt maximal 6 Monate
+        price: 67
+        sqm: 2
+        teaser_months: 6
+        teaser_price: 83
+      - comment: Rabatt maximal 6 Monate
+        price: 81
+        sqm: 2.5
+        teaser_months: 6
+        teaser_price: 90
+      - comment: Rabatt maximal 6 Monate
+        price: 87
+        sqm: 3
+        teaser_months: 6
+        teaser_price: 96
+      - price: 105
+        sqm: 3.5
+      - comment: Rabatt maximal 6 Monate
+        price: 105
+        sqm: 4
+        teaser_months: 6
+        teaser_price: 121
+      - comment: Rabatt maximal 6 Monate
+        price: 120
+        sqm: 4.5
+        teaser_months: 6
+        teaser_price: 134
+      - comment: Rabatt maximal 6 Monate
+        price: 134
+        sqm: 5
+        teaser_months: 6
+        teaser_price: 149
+      - comment: Rabatt maximal 6 Monate
+        price: 145
+        sqm: 5.5
+        teaser_months: 6
+        teaser_price: 160
+      - comment: Rabatt maximal 6 Monate
+        price: 150
+        sqm: 6
+        teaser_months: 6
+        teaser_price: 172
+      - comment: Rabatt maximal 6 Monate
+        price: 156
+        sqm: 7
+        teaser_months: 6
+        teaser_price: 193
+      - comment: Rabatt maximal 6 Monate
+        price: 183
+        sqm: 8
+        teaser_months: 6
+        teaser_price: 211
+      - comment: Rabatt maximal 6 Monate
+        price: 200
+        sqm: 9
+        teaser_months: 6
+        teaser_price: 232
+      - comment: Rabatt maximal 6 Monate
+        price: 215
+        sqm: 10
+        teaser_months: 6
+        teaser_price: 258
+      - price: 275
+        sqm: 11
+      - comment: Rabatt maximal 6 Monate
+        price: 249
+        sqm: 12
+        teaser_months: 6
+        teaser_price: 291
+      - price: 323
+        sqm: 14
+      - comment: Rabatt maximal 6 Monate
+        price: 279
+        sqm: 15
+        teaser_months: 6
+        teaser_price: 329
+      - price: 355
+        sqm: 16
+    note: Prices are valid for the first 6 months, then increase to the original
+      price.
 - title: Dein Lagerraum Köln Longerich
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLf8dnHKW6Ko91JGChCB242Gb9ovReUKw70GRxX78qrlbz-8m94Plcm4D49dP0SjA9kKo6WuX0ldDwoWdv1Ajl3yZEivdSMXujCLjkwR8YOzBUin7knWS1dZ8rEhEypiXGEmp5Q_ek3OTwU=w408-h544-k-no
   address: Robert-Perthel-Straße 23, 50739 Nippes, Deutschland
@@ -3094,6 +4218,31 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 26.41
+  scrapePrices:
+    prices:
+      - comment: Container 10 foot, 7 sqm, upper floor
+        price: 89
+        sqm: 7
+      - comment: Container 20 foot, 14 sqm, upper floor
+        price: 169
+        sqm: 14
+      - comment: Container 40 foot, 28 sqm, upper floor
+        price: 299
+        sqm: 28
+      - comment: Container 10 foot, 7 sqm, ground floor
+        price: 109
+        sqm: 7
+      - comment: Container 20 foot, 14 sqm, ground floor
+        price: 219
+        sqm: 14
+      - comment: Container 40 foot, 28 sqm, outside area
+        price: 299
+        sqm: 28
+      - comment: Storage box, 75 sqm
+        price: 759
+        sqm: 75
+    note: Prices are monthly and include VAT. A 2-month deposit is required.
+      Contracts can be terminated monthly after an initial 3-month period.
 - title: Lagerraum by J. Brücken GmbH & Co. KG
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLetcg5St3RiHw0PL3lCxe_Px77qoWtmCoLPoxJSNgdksmc_z78zj4f5RQyOEuIbAR1AsmVskIXzzgFfUodCkstCk6fT0R3ffLMXLl-O7kY5jtRv_5L2qZcN-pCkpfhd5A0j67A=w408-h306-k-no
   address: Donatusstraße 148, 50259 Pulheim-Brauweiler, Deutschland
@@ -3170,6 +4319,14 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 26.92
+  scrapePrices:
+    prices:
+      - sqm: 4.9
+        price: 107.09
+        teaser_price: null
+        teaser_months: null
+        comment: 10% discount applied to the listed price of 119 EUR/month.
+    note: ""
 - title: Shurgard Self Storage Duisburg
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLd7CEaG3gnJzW1RiLTsOCnqNTHyw7zUXTNXjofc8yzezFudaQjW4ujI9Cq2C4Eajd0nSCPDgjaLK1wXDdrxLldL-vMbYCzv5yUhDQRu8hGi08r8twoTSmdERkpj1WImWYnegDrf=w408-h306-k-no
   address: Ruhrorter Str. 92, 47059 Duisburg, Deutschland
@@ -3300,6 +4457,34 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 27.08
+  scrapePrices:
+    prices:
+      - sqm: 19.8
+        price: 273
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 19.1
+        price: 258.39
+        teaser_price: null
+        teaser_months: null
+        comment: -5% discount applied to 272 EUR
+      - sqm: 4.9
+        price: 109.79
+        teaser_price: null
+        teaser_months: null
+        comment: -10% discount applied to 122 EUR
+      - sqm: 11.1
+        price: 185.29
+        teaser_price: null
+        teaser_months: null
+        comment: -15% discount applied to 218 EUR
+      - sqm: 19.5
+        price: 273
+        teaser_price: null
+        teaser_months: null
+        comment: null
+    note: ""
 - title: Boxguard24
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLd97FmwcoHWs3ZF3Dh20hvpJuT897flcYYJJ-WKruuXwBCf6RVeIKW5xSuYOTwm4HBDqSUAMnpH9Nrq7m0b7VvGi2ij3qSlvpXi6VOGAgHqgssvnICKOpEKom7AyiS8XFsXY77z=w408-h544-k-no
   address: Leipziger Str. 53, 42109 Wuppertal, Deutschland
@@ -3430,6 +4615,16 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 27.64
+  scrapePrices:
+    prices:
+      - sqm: 26
+        price: 249.9
+        teaser_price: null
+        teaser_months: null
+        comment: Starting from approx. 26 m²
+    note: Prices are listed as 'ab X € brutto / Monat' which translates to 'from X €
+      gross / month'. Specific unit sizes and exact prices are not detailed
+      beyond the starting point. The largest mentioned size is 104 m².
 - title: XXL-Garagen Rhein-Berg
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfGPzgQ-nvLzR4CmIAJQt95lbq-OknM0JzeqgIjB3HwBhMAOsyBGhPZZbxfsaNWMVOWcSy-uCroCkYysFeuvWmudlHTlkj-iFuJg03HwtAqFJag_sqoSVBx2OiTyfzNzap8_6-H=w426-h240-k-no
   address: Straßerhof 18, 51399 Burscheid, Deutschland
@@ -3468,6 +4663,11 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 27.67
+  scrapePrices:
+    prices: []
+    note: Currently, all garages/storage units are rented. Please add yourself to
+      the waiting list via the rental inquiry form, and you will be notified
+      when a unit becomes available.
 - title: Shurgard Self Storage Köln Lövenich
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLe36349r7LOsW1gUHjQ_B_hbGSwbk0L3pZ_I4O9UasNKMimyY9qiGF3NU4xaKbxoPNAsXFXFbF8K56BjOAlsT4Z10jKQ6TF1MnlBa24omvoXnc6Lrv4eOjhBPcIZwgLGhQGJdvbIb44bdE=w426-h240-k-no
   address: Zusestraße 38, 50859 Lindenthal, Deutschland
@@ -3640,6 +4840,17 @@
       - day: Mittwoch
         hours: 24 Stunden geöffnet
   distance: 28.45
+  scrapePrices:
+    prices:
+      - comment: Price for 14m² on the 1st floor. Ground floor price is 158€.
+        price: 146
+        sqm: 14
+      - comment: Price for 4.5m² on the 1st floor. Ground floor price is 88€.
+        price: 79
+        sqm: 4.5
+    note: Prices are for private rentals. Commercial rentals are subject to an
+      additional 19% VAT. A deposit of 150€ (for 14m²) or 100€ (for 4.5m²) is
+      required.
 - title: SelfStorage Stapper Container-Lagerräume Köln
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLf5ouggvTh2aTftTdG4eyKmxPbeIyPPWRgCy_Bc8mwIAGjlD46PMbZVCn5l60-K5VwnVuOAsv_oUMRjHcioZcoJqIbwLV_7y59cYjDM7vzNoNUflYeQA58egYoVLEJqmvOgGD0=w426-h240-k-no
   address: Vogelsanger Str. 323, 50827 Ehrenfeld, Deutschland
@@ -3694,6 +4905,29 @@
       - day: Mittwoch
         hours: 05:00–00:00
   distance: 28.53
+  scrapePrices:
+    prices:
+      - sqm: 3.4
+        price: 66.46
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 4.6
+        price: 95.2
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 6.9
+        price: 124.95
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 13.9
+        price: 166.6
+        teaser_price: null
+        teaser_months: null
+        comment: null
+    note: Prices include 19% VAT.
 - title: Storebox - Dein Lager nebenan
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfVgbgpvJztnyAg1vE_zI1LlRAamD7UPQs_kBbydjd9mBQQcVinzmrROZexWMktfGJl1pcVF8ucjI1JjNSq1rIhvbySwdIoFB9W8sSemHh7Eq0pKCOTDIbialSakPn_T7C1r9RxdQ=w408-h272-k-no
   address: Freiheitstraße 69, 42853 Remscheid, Deutschland
@@ -3770,6 +5004,59 @@
     - day: Mittwoch
       hours: 06:00 to 22:00
   distance: 28.77
+  scrapePrices:
+    prices:
+      - comment: null
+        price: 15
+        sqm: 1
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 29
+        sqm: 2
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 59
+        sqm: 4.73
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 105
+        sqm: 8.25
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 60
+        sqm: 10
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 53.4
+        sqm: 8.9
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 37.8
+        sqm: 6.3
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 43.8
+        sqm: 7.3
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 192
+        sqm: 32
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 36
+        sqm: 6
+        teaser_months: null
+        teaser_price: null
+    note: Prices from https://lagerraum-wuppertal.de/
 - title: freiRaum Self Storage Köln
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdRaDihEUcplMKyolUPNCMtmuw6w3lThh8K18xgkiOvDkbMPtSIInGKUHxkNo8gaRBBu9LeTFiFZkuvZ4Oj8Ip6AvVa2mChOujItuEGQfjO6u_bMGqX3R_Wp1MfKmAHn9-Sit3r=w408-h272-k-no
   address: Boltensternstraße 157, 50735 Nippes, Deutschland
@@ -4216,6 +5503,10 @@
     - day: Mittwoch
       hours: 10:00 to 19:00
   distance: 29.93
+  scrapePrices:
+    prices: []
+    note: The website mentions "Lagerboxen ab 1m²" and "Sonderangebote" but does not
+      list specific sizes and prices.
 - title: Shurgard Self-Storage Köln Ehrenfeld
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLc8HVSaKIZiLEYnosWbm-llTshQVwhVEMrd3nK0qmY-ULVWyaHpKl6SxAAYxiAfMuZwM_iVeV8HPmUUVoQ9VCZKoaNoB2UUCXCIuLqziYssJxPNO6G5QZSU3dtu_rY03OcfLN81=w408-h272-k-no
   address: Melatengürtel 69, 50825 Ehrenfeld, Deutschland
@@ -4324,6 +5615,240 @@
       - day: Mittwoch
         hours: 06:00–23:00
   distance: 30.2
+  scrapePrices:
+    prices:
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 36
+        sqm: 1
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 50
+        sqm: 2
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 65
+        sqm: 3
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 79
+        sqm: 4
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 92
+        sqm: 5
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 119
+        sqm: 6
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 139
+        sqm: 7
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 169
+        sqm: 8
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 189
+        sqm: 9
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 200
+        sqm: 10
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 215
+        sqm: 11
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 229
+        sqm: 12
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 259
+        sqm: 13
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 279
+        sqm: 14
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 289
+        sqm: 15
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 299
+        sqm: 16
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 319
+        sqm: 17
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 169
+        sqm: 25
+      - comment: The price for 1m² is 36€/month. The price for 2m² is 50€/month. The
+          price for 3m² is 65€/month. The price for 4m² is 79€/month. The price
+          for 5m² is 92€/month. The price for 6m² is 119€/month. The price for
+          7m² is 139€/month. The price for 8m² is 169€/month. The price for 9m²
+          is 189€/month. The price for 10m² is 200€/month. The price for 11m² is
+          215€/month. The price for 12m² is 229€/month. The price for 13m² is
+          259€/month. The price for 14m² is 279€/month. The price for 15m² is
+          289€/month. The price for 16m² is 299€/month. The price for 17m² is
+          319€/month. The price for Maxi 25m² is 169€/month. The price for Maxi
+          31m² is 220€/month.
+        price: 220
+        sqm: 31
+    note: Prices are listed per month. A deposit of one month's rent is required,
+      plus an additional 30€ for the cylinder system. Contents insurance is
+      optional, starting at 5€ for values up to 2,500€, and increasing to
+      approximately 3€ per 1,000€ of value, up to a maximum of 20,000€.
 - title: Shurgard Self Storage Köln Wiener Platz
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfSDJNswi5GeTpNaceomROHMXzupfmTJP12kk6LVSlvN_Rz1GF1Nryr9veAE0HO4HDIpoECTKn7Jmhl7_ZLeiZt65Ytr1Oh8LIFoidizk8X2y1BwjiItoywtVZh2B0HyDX6z1r1=w408-h272-k-no
   address: Clevischer Ring 96, 51063 Mülheim, Deutschland
@@ -4454,6 +5979,89 @@
     - day: Mittwoch
       hours: 09:00 to 18:00
   distance: 30.59
+  scrapePrices:
+    prices:
+      - sqm: 3.5
+        price: 40
+        teaser_price: 20
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 4.5
+        price: 50
+        teaser_price: 25
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 5
+        price: 60
+        teaser_price: 30
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 5.5
+        price: 70
+        teaser_price: 35
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 6
+        price: 80
+        teaser_price: 40
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 7
+        price: 90
+        teaser_price: 45
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 8
+        price: 100
+        teaser_price: 50
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 8.5
+        price: 110
+        teaser_price: 55
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 9
+        price: 115
+        teaser_price: 57.5
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 9.5
+        price: 120
+        teaser_price: 60
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 10
+        price: 130
+        teaser_price: 65
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 11
+        price: 140
+        teaser_price: 70
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 14.5
+        price: 180
+        teaser_price: 90
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 15
+        price: 190
+        teaser_price: 95
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 15.5
+        price: 200
+        teaser_price: 100
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+      - sqm: 20
+        price: 250
+        teaser_price: 125
+        teaser_months: 2
+        comment: 50% off for the first 2 months
+    note: Prices shown include a 50% discount for the first 2 months.
 - title: Lagerraum Moers
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeHifIy4iiLJLbbZxJuvNIY_4AcSR_5CsKORWDshAZF7lPcMdDYWRbxAlcqJXHsn50KMYLneVnkGW-_NzxL43_sezksoIZSVRQrVvjrRcrVvD0hIYXPkF9z-KyKgdTi5dGx2NXX=w408-h306-k-no
   address: Am Schürmannshütt 29, 47441 Moers, Deutschland
@@ -4570,6 +6178,119 @@
     - day: Mittwoch
       hours: 09:00 to 18:00
   distance: 30.95
+  scrapePrices:
+    prices:
+      - sqm: 1
+        price: 20
+        teaser_price: 10
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 4
+        price: 100
+        teaser_price: 50
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 5
+        price: 125
+        teaser_price: 62.5
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 6
+        price: 132
+        teaser_price: 66
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 9
+        price: 154
+        teaser_price: 77
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 9.5
+        price: 165
+        teaser_price: 82.5
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 10
+        price: 176
+        teaser_price: 88
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 12
+        price: 220
+        teaser_price: 110
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 12.5
+        price: 198
+        teaser_price: 99
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 13.5
+        price: 230
+        teaser_price: 115
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 14
+        price: 220
+        teaser_price: 110
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 14.5
+        price: 190
+        teaser_price: 95
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 15
+        price: 280
+        teaser_price: 140
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 18.5
+        price: 220
+        teaser_price: 110
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 23
+        price: 250
+        teaser_price: 125
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 36.5
+        price: 360
+        teaser_price: 180
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 45.5
+        price: 470
+        teaser_price: 235
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 46.5
+        price: 500
+        teaser_price: 250
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 49
+        price: 420
+        teaser_price: 210
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 56
+        price: 600
+        teaser_price: 300
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 59
+        price: 550
+        teaser_price: 275
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+      - sqm: 113
+        price: 800
+        teaser_price: 400
+        teaser_months: 2
+        comment: 50% Rabatt in den ersten 2 Monaten
+    note: 50% Rabatt in den ersten 2 Monaten
 - title: BOXIE24 Lagerraum Köln | Self Storage
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLf4j1-PmtlBAoe7FtCo2GnVZW7HXRoN8uCjugbL2tqUe1xWxk5P-3QSBYYLA3d4VqwPLdCDnN-G11sxkO-LNFXOsR6ix8xqrgu53lL2aN4fgMLR4Ong9vW50sFhWbrw2LBTuEPLew=w408-h268-k-no
   address: Hohenzollernring 57, 50672 Köln, Deutschland
@@ -4639,6 +6360,120 @@
       - day: Mittwoch
         hours: 08:00–17:00
   distance: 31.02
+  scrapePrices:
+    prices:
+      - sqm: 1
+        price: 16.97
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 2
+        price: 23.06
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 3
+        price: 32.19
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 4
+        price: 41.33
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 5
+        price: 45.67
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 6
+        price: 54.8
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 7
+        price: 63.95
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 8
+        price: 70.91
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 9
+        price: 80.04
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 10
+        price: 91.35
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 11
+        price: 98.74
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 12
+        price: 106.14
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 13
+        price: 120.06
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 14
+        price: 127.02
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 15
+        price: 134.42
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 16
+        price: 141.81
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 17
+        price: 149.21
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 18
+        price: 156.6
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 19
+        price: 165.73
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 20
+        price: 174.87
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 25
+        price: 208.8
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+      - sqm: 30
+        price: 243.17
+        teaser_price: null
+        teaser_months: null
+        comment: Price per 4 weeks. 50% new customer discount applied.
+    note: Prices are per 4 weeks. The 50% new customer discount is temporary. The
+      prices listed are the discounted prices.
 - title: mylager | Self Storage | Essen-Rellinghausen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLd-jBU3vsQF6esCxumRgSYgPeQY5M39aN6F8P8TWmJS1rO5J6anUP4T5KFhuEO74QnDgqsRv5jwYK6uSC2xm1fFYlDKugxYvwxyXoPiEzSsPDFisLyRZF1sRVP_zp07JjXOB8HAyJrmW0CF=w408-h272-k-no
   address: Schnabelstraße 9, 45134 Essen, Deutschland
@@ -4693,6 +6528,25 @@
       - day: Mittwoch
         hours: 24 Stunden geöffnet
   distance: 31.16
+  scrapePrices:
+    prices:
+      - sqm: 3.5
+        price: 40
+        teaser_price: null
+        teaser_months: null
+        comment: The price is discounted for the first 2 months.
+      - sqm: 7
+        price: 60
+        teaser_price: null
+        teaser_months: null
+        comment: The price is discounted for the first 2 months.
+      - sqm: 14
+        price: 100
+        teaser_price: null
+        teaser_months: null
+        comment: The price is discounted for the first 2 months.
+    note: The prices listed are discounted for the first 2 months. The regular
+      prices are 80€, 120€, and 200€ respectively.
 - title: Storebox - Dein Lager nebenan
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLctLHlTERtd1_CgjYi4rgLD3xf8cw7Q2Fh9MOcxEPA2pG2_jwlQJ3EqjLOy3liJ02Fs-J_IOo34QIG3LjQ-20bFDsOC-fb1W3-4HK5gOCb1Myx7r20Cj0cXOBngqbq4EV0nVdL-=w408-h272-k-no
   address: Richard-Wagner-Str. 27, 50674 Köln, Deutschland
@@ -4731,6 +6585,33 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 31.45
+  scrapePrices:
+    prices:
+      - sqm: 1.9
+        price: 88
+        comment: Abteil 32
+      - sqm: 3
+        price: 121
+        comment: Abteil 33
+      - sqm: 4.4
+        price: 158
+        comment: Abteil 35
+      - sqm: 2.8
+        price: 116
+        comment: Abteil 41
+      - sqm: 1.9
+        price: 88
+        comment: Abteil 44
+      - sqm: 1.5
+        price: 73
+        comment: Abteil 51
+      - sqm: 2.8
+        price: 116
+        comment: Abteil 56
+      - sqm: 2.9
+        price: 118
+        comment: Abteil 57
+    note: None
 - title: Lagerraum365 Marsdorf
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeXsgvfUYDgzrWQrZ767EqYNrpacjnMdFQdrvM1-bxDfyL3n5WtPC19ftV5haZObhE3ZjBWAMIzq8E_3KDOmvsMxMTLse53YrLRkuXfaK7_WWZhwTLBHGNtzPFfI2475DczclMjBQ=w408-h544-k-no
   address: Max-Planck-Straße 13b, 50858 Lindenthal, Deutschland
@@ -4839,6 +6720,24 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 31.64
+  scrapePrices:
+    prices:
+      - comment: The pricing for Köln-Porz is 199€/month for a 15m² Premium Container
+          EG. There is a one-time service fee of 29€.
+        sqm: 15
+        price: 199
+      - comment: The pricing for Köln-Dellbrück is 189€/month for a 15m² Premium
+          Container EG. There is a one-time service fee of 29€.
+        sqm: 15
+        price: 189
+      - comment: The pricing for Köln-Rodenkirchen is 159€/month for a 15m² Premium
+          Container EG. The rent increases by 20€ in the 7th month. There is a
+          one-time service fee of 29€.
+        teaser_price: 159
+        teaser_months: 6
+        price: 179
+    note: The pricing is for 15m² containers. A 29€ service fee is applied once upon
+      rental.
 - title: Space Plus Selfstorage - Lagerraum mieten Essen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfFSISZqiitmQtTURKrYGZ_YTkIxfnq38h8QE7dhsgIzDcg8H2SjBLV_Pj1jlZKPFtPXQSxct7-PGIhN-IgPqXjS2xwUa-EhMP-9LcIGvhSKjFjjBxla4A3nWgJs9SBFKISK1-73VrxCro=w408-h272-k-no
   address: Haedenkampstraße 20, 45143 Essen-Stadtbezirke III, Deutschland
@@ -4931,6 +6830,12 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 31.87
+  scrapePrices:
+    prices: []
+    note: No pricing information found on the website. The website mentions storage
+      units available in sizes of approximately 23, 28, or 31 sqm. It is
+      recommended to contact the business directly or search for pricing
+      information separately.
 - title: Shurgard Self Storage Essen Westviertel
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLf4tu50CDbtkQgyEaJGKh1UlfO4Cgs_1sOcHO1hqWEMmC0ZPvFTZF7rVLjlWIewID0H561EpZxjmlnBjHwdFdbsbRgso_LnC7WwJrYKNx_dJMbTML-tVa2hVgrCvJw-7qt7Y7Sm=w408-h544-k-no
   address: Frohnhauser Str. 76, 45143 Essen, Deutschland
@@ -4985,6 +6890,35 @@
       - day: Mittwoch
         hours: 07:00–21:00
   distance: 31.9
+  scrapePrices:
+    prices:
+      - sqm: 3
+        price: 36
+        teaser_price: 1
+        teaser_months: 1
+        comment: Special price
+      - sqm: 9
+        price: 74
+        teaser_price: 1
+        teaser_months: 1
+        comment: Special price
+      - sqm: 6
+        price: 47
+        teaser_price: 1
+        teaser_months: 1
+        comment: Special price
+      - sqm: 1
+        price: 18
+        teaser_price: 1
+        teaser_months: 1
+        comment: Special price
+      - sqm: 1.5
+        price: 27
+        teaser_price: 1
+        teaser_months: 1
+        comment: Special price
+    note: Prices are based on a special offer for the first month. Regular prices
+      are listed as '/Monat'.
 - title: Maxi Garagen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLei9uPpXtIJAKcCkEEs1b1KUqnEL5EQcsGi2WYWXaQefIruUYw4H_BUtGh0QbifcbxPERmWsbWsRo16koY33wFL7dFQ6ooiFUMVHfgyzSyK3WDtatV9dt99h2dEM-KyD6WayXny=w426-h240-k-no
   address: Lenneper Str. 126, 42289 Wuppertal-Heckinghausen, Deutschland
@@ -5253,6 +7187,24 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 32.35
+  scrapePrices:
+    prices:
+      - sqm: 17
+        price: 230
+        comment: 17m2
+      - sqm: 30
+        price: 355
+        comment: 30m2
+      - sqm: 31
+        price: 370
+        comment: 31m2
+      - sqm: 60
+        price: 595
+        comment: 60m2
+      - sqm: 121
+        price: 1215
+        comment: 121m2
+    note: Prices are monthly rent.
 - title: primagaragen.de
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdbLb0fj0RA68BRT78Wx6sU_0zjg4eDiMeXCC-Nc_JRwFVri6agCFfT_57Lr8C_AZbuES_rqv5EQQXDaOcKznzBV4NhYTmcNzFdL0Gm4jMlkTleDSf9uqn20NQUyyBI-uumUcQz=w426-h240-k-no
   address: Kölner Str. 72, 50226 Frechen-Lindenthal, Deutschland
@@ -5561,6 +7513,18 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 33.64
+  scrapePrices:
+    prices:
+      - sqm: 5
+        price: 109.5
+        comment: Price is an estimate based on 244 EUR per 4 weeks, offer may change
+          after promotion ends
+      - sqm: 6
+        price: 122
+        comment: Price is an estimate based on 219 EUR per 4 weeks, offer may change
+          after promotion ends
+    note: Prices are estimated from 4-week rates. A '−50% auf bis zu 12 Wochen'
+      promotion is active.
 - title: MEGA Mietpark Essen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLczGBj8_8zufBxcVyO_p2VgX9s4UDoW9iox361WiAqfXAf5_PW3GY8lNS5BWu7c3q3WH50x3wBGuv8dbcAwXQBAbQuTXvbPxwsf4fLQau3I9Hp_7z4MdrmdzBjHJ74Y60F4oHOa8hHGQrKb=w408-h306-k-no
   address: Carolus-Magnus-Straße 55, 45356 Essen, Deutschland
@@ -5655,6 +7619,14 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 34.2
+  scrapePrices:
+    prices:
+      - sqm: 28
+        price: 199
+        teaser_price: null
+        teaser_months: null
+        comment: Price is for 4 weeks, not monthly.
+    note: ""
 - title: safeDEPOT Selfstorage
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLesFf-mh-uzG50nvhziMB_Ea1Gm4XoC5ZKp5TQ2yM9H09uPj3x-ypeaYOCEp3EnhStcQDrrLImceEQc6hmGJ3N95vpETdeyw5twqH4q3EzWnI3LkP_xxJixxD9nm-JjpaHRwEBEXA=w408-h306-k-no
   address: Bottroper Str. 329, 45356 Essen-Stadtbezirk IV, Deutschland
@@ -5693,6 +7665,16 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 34.24
+  scrapePrices:
+    prices:
+      - price: 149
+        comment: "Container measures: Length: 5.90 m, Width: 2.35 m, Height: 2.40 m.
+          Approx. sqm calculated as Volume / 2 = (5.90 * 2.35 * 2.40) / 2 =
+          16.67 m³ / 2 = 8.33 sqm. Original cubic meters: 16.67 m³."
+        sqm: 8.33
+    note: The provided price is for commercial customers and does not include VAT.
+      The unit dimensions are 5.90m length, 2.35m width, and 2.40m height,
+      resulting in approximately 16.67 cubic meters.
 - title: Shurgard Self Storage Köln Poll
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeLPa0rrn5dT-qK0c7j4Tp9gU4KHo5IJBLWDIvdQeAQ4nc9EJdKcnkHy7k14mrCEpWGsc7cQZrqUKqcIsmr2iq5XZfFlITIpf0lnoSMmlAwepFKJRmQgnTLouYfe9tiAan8pMPY=w408-h272-k-no
   address: Ernst-Weyden-Straße 7, 51105 Porz, Deutschland
@@ -5910,6 +7892,10 @@
   reviewsCount: null
   openingHours: []
   distance: 34.8
+  scrapePrices:
+    prices: []
+    note: The website returned a 404 error, so I could not retrieve the pricing
+      information.
 - title: Boxguard24
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLctdqPZmKoqGQOrQmAKYLCjRhRCVOX5a_ORzlBIYDbJ8x8Osngtu6e0341Q71IPi2if7RiRhu23DAn-vR4tDb6dwwKlbbWzdIOwNPIv_lqcoPxz6UnPzqyXj06WhGq7Kv5um0ERxqkyIBla=w408-h271-k-no
   address: Bredenscheider Str. 119/Halle 5, 45527 Hattingen, Deutschland
@@ -6176,6 +8162,10 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 36.43
+  scrapePrices:
+    prices: []
+    note: Specific unit sizes and prices are not available on the page, only a
+      starting price for garages and a maximum size.
 - title: Lagermeile Duisburg
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLexHoAF_h7L0taOoHeeLttnzSlWSiHItlUR8_bTgi6JxaSt9NsCSw0rmW1KFUAiDp4RCs1FvQFym2YXs0BeGDyxAnoeBj-VFHKtFwXjaX7K1aCRfy2MA6SOWokySyVW2-FeRLXf=w408-h279-k-no
   address: Kantstraße 19A, 47179 Walsum, Deutschland
@@ -6252,6 +8242,58 @@
     - day: Mittwoch
       hours: 06:00 to 22:00
   distance: 36.6
+  scrapePrices:
+    prices:
+      - comment: "Size S: 1.5m² for 38.00€, 1.7m² for 42.00€. Size M: 3.1m² for 55.00€,
+          3.3m² for 61.00€, 3.4m² for 65.00€, 3.5m² for 69.00€. Size L: 6.0m²
+          for 125.00€, 6.5m² for 131.00€. Prices are for 4 weeks. Offer: 20%
+          discount on the first rental period if booked in September."
+        price: 38
+        sqm: 1.5
+      - comment: "Size S: 1.5m² for 38.00€, 1.7m² for 42.00€. Size M: 3.1m² for 55.00€,
+          3.3m² for 61.00€, 3.4m² for 65.00€, 3.5m² for 69.00€. Size L: 6.0m²
+          for 125.00€, 6.5m² for 131.00€. Prices are for 4 weeks. Offer: 20%
+          discount on the first rental period if booked in September."
+        price: 42
+        sqm: 1.7
+      - comment: "Size S: 1.5m² for 38.00€, 1.7m² for 42.00€. Size M: 3.1m² for 55.00€,
+          3.3m² for 61.00€, 3.4m² for 65.00€, 3.5m² for 69.00€. Size L: 6.0m²
+          for 125.00€, 6.5m² for 131.00€. Prices are for 4 weeks. Offer: 20%
+          discount on the first rental period if booked in September."
+        price: 55
+        sqm: 3.1
+      - comment: "Size S: 1.5m² for 38.00€, 1.7m² for 42.00€. Size M: 3.1m² for 55.00€,
+          3.3m² for 61.00€, 3.4m² for 65.00€, 3.5m² for 69.00€. Size L: 6.0m²
+          for 125.00€, 6.5m² for 131.00€. Prices are for 4 weeks. Offer: 20%
+          discount on the first rental period if booked in September."
+        price: 61
+        sqm: 3.3
+      - comment: "Size S: 1.5m² for 38.00€, 1.7m² for 42.00€. Size M: 3.1m² for 55.00€,
+          3.3m² for 61.00€, 3.4m² for 65.00€, 3.5m² for 69.00€. Size L: 6.0m²
+          for 125.00€, 6.5m² for 131.00€. Prices are for 4 weeks. Offer: 20%
+          discount on the first rental period if booked in September."
+        price: 65
+        sqm: 3.4
+      - comment: "Size S: 1.5m² for 38.00€, 1.7m² for 42.00€. Size M: 3.1m² for 55.00€,
+          3.3m² for 61.00€, 3.4m² for 65.00€, 3.5m² for 69.00€. Size L: 6.0m²
+          for 125.00€, 6.5m² for 131.00€. Prices are for 4 weeks. Offer: 20%
+          discount on the first rental period if booked in September."
+        price: 69
+        sqm: 3.5
+      - comment: "Size S: 1.5m² for 38.00€, 1.7m² for 42.00€. Size M: 3.1m² for 55.00€,
+          3.3m² for 61.00€, 3.4m² for 65.00€, 3.5m² for 69.00€. Size L: 6.0m²
+          for 125.00€, 6.5m² for 131.00€. Prices are for 4 weeks. Offer: 20%
+          discount on the first rental period if booked in September."
+        price: 125
+        sqm: 6
+      - comment: "Size S: 1.5m² for 38.00€, 1.7m² for 42.00€. Size M: 3.1m² for 55.00€,
+          3.3m² for 61.00€, 3.4m² for 65.00€, 3.5m² for 69.00€. Size L: 6.0m²
+          for 125.00€, 6.5m² for 131.00€. Prices are for 4 weeks. Offer: 20%
+          discount on the first rental period if booked in September."
+        price: 131
+        sqm: 6.5
+    note: Prices are for 4 weeks, not monthly. The offer of 20% discount on the
+      first rental period is only valid if booked in September.
 - title: XXL Garagen- und Lagerpark Schwelm
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdxle-EBbjCrnOLYewd5RWXp9dM8pXb0pajo2XV_HDVf39MxOg2DatapXGJjdC1lpXYfVWEtNRyPjxnGdgb22KeNSb2CjGXQQI6vLtLOCYUvy9P6vciS-jYIBMqPqVTgB75SlDX0g=w408-h520-k-no
   address: Langendreerstraße 47, 44388 Dortmund, Deutschland
@@ -6346,6 +8388,42 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 37.46
+  scrapePrices:
+    prices:
+      - sqm: 60
+        price: 750
+        comment: Halle 01
+      - sqm: 12
+        price: 200
+        comment: Halle 02, 05
+      - sqm: 48
+        price: 500
+        comment: Halle 03, 04
+      - sqm: 60
+        price: 750
+        comment: Halle 06
+      - sqm: 14
+        price: 190
+        comment: Lagerraum 1-8
+      - sqm: 10
+        price: 145
+        comment: Lagerraum 9-10
+      - sqm: 7.5
+        price: 120
+        comment: Lagerraum 11-18
+      - sqm: 30
+        price: 390
+        comment: Lagerraum 19, 30
+      - sqm: 9
+        price: 140
+        comment: Lagerraum 21-29
+      - sqm: 5.5
+        price: 85
+        comment: Lagerraum 20
+      - sqm: 18
+        price: 190
+        comment: Einzelgarage
+    note: All prices include VAT.
 - title: BOXIE24 Lagerraum Köln Porz | Self Storage
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLc3uxQVxC2iD1MY31s7YYz7fuUykM-TbJ8BoOTgduXxCjdAmv889BIf4CP5fVSy8r_bUt9zT41y9H4E0sI3S935S_1MwA49AA6ESv0_VAqq7bT805OiFqJXuhlju69Mhl63hCY=w408-h272-k-no
   address: Ettore-Bugatti-Straße 20, 51149 Porz, Deutschland
@@ -6415,6 +8493,120 @@
       - day: Mittwoch
         hours: 08:00–17:00
   distance: 37.58
+  scrapePrices:
+    prices:
+      - comment: 50% Neukunden-Rabatt
+        price: 16.97
+        sqm: 1
+        teaser_months: 1
+        teaser_price: 16.97
+      - comment: 50% Neukunden-Rabatt
+        price: 23.06
+        sqm: 2
+        teaser_months: 1
+        teaser_price: 23.06
+      - comment: 50% Neukunden-Rabatt
+        price: 32.19
+        sqm: 3
+        teaser_months: 1
+        teaser_price: 32.19
+      - comment: 50% Neukunden-Rabatt
+        price: 41.33
+        sqm: 4
+        teaser_months: 1
+        teaser_price: 41.33
+      - comment: 50% Neukunden-Rabatt
+        price: 45.67
+        sqm: 5
+        teaser_months: 1
+        teaser_price: 45.67
+      - comment: 50% Neukunden-Rabatt
+        price: 54.8
+        sqm: 6
+        teaser_months: 1
+        teaser_price: 54.8
+      - comment: 50% Neukunden-Rabatt
+        price: 63.95
+        sqm: 7
+        teaser_months: 1
+        teaser_price: 63.95
+      - comment: 50% Neukunden-Rabatt
+        price: 70.91
+        sqm: 8
+        teaser_months: 1
+        teaser_price: 70.91
+      - comment: 50% Neukunden-Rabatt
+        price: 80.04
+        sqm: 9
+        teaser_months: 1
+        teaser_price: 80.04
+      - comment: 50% Neukunden-Rabatt
+        price: 91.35
+        sqm: 10
+        teaser_months: 1
+        teaser_price: 91.35
+      - comment: 50% Neukunden-Rabatt
+        price: 98.74
+        sqm: 11
+        teaser_months: 1
+        teaser_price: 98.74
+      - comment: 50% Neukunden-Rabatt
+        price: 106.14
+        sqm: 12
+        teaser_months: 1
+        teaser_price: 106.14
+      - comment: 50% Neukunden-Rabatt
+        price: 120.06
+        sqm: 13
+        teaser_months: 1
+        teaser_price: 120.06
+      - comment: 50% Neukunden-Rabatt
+        price: 127.02
+        sqm: 14
+        teaser_months: 1
+        teaser_price: 127.02
+      - comment: 50% Neukunden-Rabatt
+        price: 134.42
+        sqm: 15
+        teaser_months: 1
+        teaser_price: 134.42
+      - comment: 50% Neukunden-Rabatt
+        price: 141.81
+        sqm: 16
+        teaser_months: 1
+        teaser_price: 141.81
+      - comment: 50% Neukunden-Rabatt
+        price: 149.21
+        sqm: 17
+        teaser_months: 1
+        teaser_price: 149.21
+      - comment: 50% Neukunden-Rabatt
+        price: 156.6
+        sqm: 18
+        teaser_months: 1
+        teaser_price: 156.6
+      - comment: 50% Neukunden-Rabatt
+        price: 165.73
+        sqm: 19
+        teaser_months: 1
+        teaser_price: 165.73
+      - comment: 50% Neukunden-Rabatt
+        price: 174.87
+        sqm: 20
+        teaser_months: 1
+        teaser_price: 174.87
+      - comment: 50% Neukunden-Rabatt
+        price: 208.8
+        sqm: 25
+        teaser_months: 1
+        teaser_price: 208.8
+      - comment: 50% Neukunden-Rabatt
+        price: 243.17
+        sqm: 30
+        teaser_months: 1
+        teaser_price: 243.17
+    note: Prices are per 4 weeks and include a 50% new customer discount for the
+      first month.
 - title: CO LAGER KÖLN
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcNUMTVrD0xl_zZpohKduczJSEmLinrw58DKUG5QlnaJ856qISzmlHDMhWLvn2nfokBKIkhQEUtJpfC3KJ6qwQsV3PUWrno9xv-GF0GRrB8WTTTxAFtgTLpraqjiEBr15eVHvNkbiRCjXE=w408-h544-k-no
   address: Ettore-Bugatti-Straße 49, 51149 Porz, Deutschland
@@ -6518,6 +8710,14 @@
       - day: Mittwoch
         hours: 24 Stunden geöffnet
   distance: 37.74
+  scrapePrices:
+    prices:
+      - comment: The listed price is for a 20 ft container with dimensions 5.9m x 2.35m
+          x 2.39m, resulting in a floor area of 13.9 sqm and a volume of 33.2
+          m³. The price includes 19% VAT.
+        price: 99
+        sqm: 13.9
+    note: Only one size and price were found.
 - title: Lager
   imageUrl: null
   address: Kruppstraße 7, 47475 Kamp-Lintfort, Deutschland
@@ -6535,6 +8735,12 @@
   reviewsCount: null
   openingHours: []
   distance: 38.31
+  scrapePrices:
+    prices: []
+    note: Specific unit sizes and prices for self-storage units in Kamp-Lintfort
+      were not found on the SaveSpace website. Pricing for the storage with
+      pick-up service starts at €200.99 for 4 sqm with a 12-month minimum
+      contract.
 - title: XXL-Garagen Thiel
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xHv-No9NQmkrSJQLhyz3yw&cb_client=search.gws-prod.grass&w=408&h=240&yaw=335.57025&pitch=0&thumbfov=100
   address: Kruppstraße 7, 47475 Kamp-Lintfort, Deutschland
@@ -6696,6 +8902,25 @@
     fiveStar: 5
   openingHours: []
   distance: 39.64
+  scrapePrices:
+    prices:
+      - price: 270
+        teaser_price: null
+        teaser_months: null
+        comment: Single / Single High
+      - price: 525
+        teaser_price: null
+        teaser_months: null
+        comment: Double / Double High
+      - price: 525
+        teaser_price: null
+        teaser_months: null
+        comment: Superior / Superior High
+      - price: 920
+        teaser_price: null
+        teaser_months: null
+        comment: Deluxe / Deluxe High
+    note: Prices are per month. No sqm information available.
 - title: Selfstorage und Großraum-Garagen Lachner
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=MCgB_gMrBHJY-pSE_C6KGg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=261.8792&pitch=0&thumbfov=100
   address: 46539 Dinslaken, Deutschland
@@ -6720,6 +8945,9 @@
     fiveStar: 0
   openingHours: []
   distance: 39.83
+  scrapePrices:
+    prices: []
+    note: No prices found on the page.
 - title: StoreMax Storage Köln-Rodenkirchen - Lagerraum mieten!
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdDoJ100_rV240GvV3zLbcaObt0Si7Jxkn-WE6DUBKTzoJWBCaOo2C9ULigEX5p_WI2ebwyWniJXEwOukMj0pC-xIzrMhNzg-fiulPkvWTHvUpFiqH3j7r71ptMW0PV0cPlQp-blOhmuRk4=w408-h306-k-no
   address: Godorfer Hauptstraße 173, 50997 Köln, Deutschland
@@ -6758,6 +8986,15 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 39.88
+  scrapePrices:
+    prices:
+      - price: 159
+        comment: The price increases by €20 in the 7th month.
+        teaser_price: null
+        teaser_months: null
+        sqm: 15
+    note: Only 15m² units are listed with prices. The price for Köln-Rodenkirchen is
+      €159/month, with a €20 increase after 6 months.
 - title: Storebox - Dein Lager nebenan
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLe-y3I5kl51eo_jZiD3oBbs0ZrbkX2jl-PeTUPFzuYHHsEDZ-nkePMOD6xqdm4wHp-8vbtBr8fuYE8ldb9zPYKDZ5HdxBElKo3235jgNU_9zo1UiQN2p_X_4Rhf3bqZ1ZKRFSs=w408-h272-k-no
   address: Gladbecker Str. 287, 46240 Bottrop, Deutschland
@@ -6796,6 +9033,89 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 39.95
+  scrapePrices:
+    prices:
+      - comment: null
+        price: 82.79
+        sqm: 2.8
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 47.69
+        sqm: 1.5
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 56.69
+        sqm: 1.8
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 82.79
+        sqm: 2.8
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 38.69
+        sqm: 1.2
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 53.09
+        sqm: 1.7
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 82.79
+        sqm: 2.8
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 56.69
+        sqm: 1.8
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 145.79
+        sqm: 6.5
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 74.69
+        sqm: 2.8
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 176.39
+        sqm: 7.4
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 85.49
+        sqm: 2.9
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 105.29
+        sqm: 3.7
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 110.69
+        sqm: 4.5
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 74.69
+        sqm: 2.8
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 75.59
+        sqm: 2.5
+        teaser_months: null
+        teaser_price: null
+    note: All prices include a 10% discount.
 - title: Das Lagerhaus
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfyd9YuGDCGBFo3I48MIXvPOlvf3alK-Ei1RMbB5dz57U-kPdo4n7wZRihZOqo0OYFUCOlPmb2KanVDPdmBpfhGvVciZlFv8JrC7unUpXIFhYmo-9c2K-xWgyg76Qpqk2vRrjre=w408-h544-k-no
   address: Industriestraße 24, 42477 Radevormwald, Deutschland
@@ -6909,6 +9229,26 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 40.65
+  scrapePrices:
+    prices:
+      - comment: "Servicegebühr: EUR 29 einmalig bei Anmietung. Kaution: 2 Monatsmieten
+          ohne Rabatt. Kündigungsfrist: 1 Monat jeweils aufs Monatsende."
+        price: 199
+        sqm: 15
+      - comment: "Servicegebühr: EUR 29 einmalig bei Anmietung. Kaution: 2 Monatsmieten
+          ohne Rabatt. Kündigungsfrist: 1 Monat jeweils aufs Monatsende."
+        price: 189
+        sqm: 15
+      - comment: "Die Miete erhöht sich im 7. Monat um 20 €. Servicegebühr: EUR 29
+          einmalig bei Anmietung. Kaution: 2 Monatsmieten ohne Rabatt.
+          Kündigungsfrist: 1 Monat jeweils aufs Monatsende."
+        teaser_months: 6
+        teaser_price: 159
+        price: 179
+        sqm: 15
+    note: All prices are for 15m² Premium Container EG. The prices do not include a
+      one-time service fee of EUR 29 and a deposit of 2 monthly rents. The
+      notice period is 1 month to the end of the month.
 - title: Uhe Lagerung
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=g5e9Hm7t7kx7_lNM1_KuPw&cb_client=search.gws-prod.grass&w=408&h=240&yaw=340.78687&pitch=0&thumbfov=100
   address: Prinz-Regent-Straße 78, 44795 Bochum Südwest, Deutschland
@@ -6964,6 +9304,24 @@
     - day: Mittwoch
       hours: 08:00 to 17:00
   distance: 40.75
+  scrapePrices:
+    prices:
+      - comment: The dimensions of this storage box are 2.19 x 2.23 x 2.33 m.
+        price: 94.79
+        sqm: 5.2
+      - comment: The dimensions of this container are 2.39 x 2.35 x 2.83 m.
+        price: 112.5
+        sqm: 7
+      - comment: The dimensions of this storage box are 2.21 x 1.33 x 2.33 m.
+        price: 53.24
+        sqm: 3
+      - comment: The dimensions of this container are 2.38 x 1.56 x 2.26 m.
+        price: 69.9
+        sqm: 3.5
+      - comment: The dimensions of this storage box are 0.14 x 0.80 x 1.20 m.
+        price: 12.62
+        sqm: 0.11
+    note: The price for the 18 sqm container is available upon request.
 - title: Haus des Lagers Gelsenkirchen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfs-vZVjj80GqhauJqF02jitvSPELnZrcNzxkB_yGsd57ryHsFwpAnItKNX2fobjZ8ovEGvXeM-IfOyJZNY1meuE2M9E-6fSCQvPZ0v9KtppzcqCAWjf6qB0AUs4XlK_VCzkQFQHg=w408-h544-k-no
   address: Wildenbruchstraße 36, 45888 Gelsenkirchen, Deutschland
@@ -7018,6 +9376,22 @@
       - day: Mittwoch
         hours: 24 Stunden geöffnet
   distance: 40.97
+  scrapePrices:
+    prices:
+      - comment: "Small: 1-2.5 sqm"
+        price: 35
+        sqm: 2.5
+      - comment: "Medium: 3-4.5 sqm"
+        price: 60
+        sqm: 4.5
+      - comment: "Large: 5-7 sqm"
+        price: 90
+        sqm: 7
+      - comment: "X-Large: 8-60 sqm"
+        price: 130
+        sqm: 60
+    note: There is a "1 month free" promotion, which means you get 2 months for the
+      price of 1. This is reflected in the teaser_price and teaser_months.
 - title: Elbtainer Storage Gmbh
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cIXodBLl675ueK2HUulM7g&cb_client=search.gws-prod.grass&w=408&h=240&yaw=307.20096&pitch=0&thumbfov=100
   address: Kölnstraße 217, 50321 Brühl-Roddergrube, Deutschland
@@ -7050,6 +9424,14 @@
     - day: Mittwoch
       hours: 08:00 to 17:00
   distance: 41.22
+  scrapePrices:
+    prices:
+      - sqm: 15
+        price: 100
+        teaser_price: null
+        teaser_months: null
+        comment: 20 Fuss Container
+    note: Prices for 8, 10, and 40 ft containers are not available.
 - title: ShipShak GmbH
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcLeqiuCuw0_j9W0DH76ZaNYtWo3P4jwaf4YttyD8lL7AN4ME0WXmF0mkXQ14iO3QJ0I4sUIRp9R5dYkYb1SATYFslRF5mo5zmxgNYMTPzA_ktfV6k5n7PLbqyGnMprRLIKMpcXs2Jvk_tz=w408-h306-k-no
   address: Berzdorfer Str. 5, 50321 Brühl, Deutschland
@@ -7113,6 +9495,14 @@
       - day: Mittwoch
         hours: 06:00–22:00
   distance: 41.58
+  scrapePrices:
+    prices:
+      - sqm: 15
+        price: 189
+        teaser_price: null
+        teaser_months: null
+        comment: 15 m² Lagerfläche in einem 20-Fuß-Lagercontainer.
+    note: Keine anderen Größen oder Preise gefunden.
 - title: Storage24
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeBmbiiamsOFldRsDi7vppuD3u7DGg9acpBqwgxbvUkYoqUHRWX7Ad5VhYlK-SM7ZArLmn16Nauj3amvMaEAmFUXFz-Kdj5LuKg5i-ETu9nw5waJ07GLxCyJU6zfW_JoB4ost2Y=w408-h272-k-no
   address: Sürther Str. 171, 50321 Brühl, Deutschland
@@ -7189,6 +9579,12 @@
     - day: Mittwoch
       hours: 08:00 to 16:30
   distance: 42.5
+  scrapePrices:
+    prices: []
+    note: No prices found on the provided website. The website mentions available
+      storage box sizes (e.g., 1 m², 4.5 m², 6 m², 10 m², 12 m², 16 m², 20 m²,
+      25 m²) but does not list specific monthly prices. It suggests contacting
+      them directly for current pricing.
 - title: Space Plus Selfstorage - Lagerraum mieten Gelsenkirchen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfuxX5bDPkaoc9gmnLhcjxLWxNhswdkqo1XIU8XlPwde785ZBPK1EhGpkGkYFXOifqXHRnCYdQDmmcN_qDk7U75U-zGGekghM7Sza3ashaFQu_CxgCEc42J_JRd_kYJ9Plbq5HLmas0XgGV=w408-h306-k-no
   address: Theodor-Otte-Straße 150a, 45897 Gelsenkirchen-West, Deutschland
@@ -7281,6 +9677,29 @@
     - day: Mittwoch
       hours: 06:00 to 22:00
   distance: 43.17
+  scrapePrices:
+    prices:
+      - comment: The promotional price is for the first 8 weeks.
+        price: 15.96
+        sqm: 1
+        teaser_months: 8
+        teaser_price: 7.98
+      - comment: The promotional price is for the first 8 weeks.
+        price: 51.96
+        sqm: 3
+        teaser_months: 8
+        teaser_price: 25.98
+      - comment: The promotional price is for the first 8 weeks.
+        price: 75.96
+        sqm: 5
+        teaser_months: 8
+        teaser_price: 37.98
+      - comment: The promotional price is for the first 8 weeks.
+        price: 119.96
+        sqm: 10
+        teaser_months: 8
+        teaser_price: 59.98
+    note: Prices are listed per 4 weeks. Converted to monthly prices for consistency.
 - title: SAFE-BOX Gelsenkirchen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLde7yh3nzUdcjPFtMGxD1fCpZsGhOy6AwBdXlYPyrGkgdcj4lVyS2sPVd_B_bZWerFqEFxjiLfn80Px9VLQNm36eCJ4s8jo6eEjJIcYpDUlqem2GZotfWzo95San3xrN_OSGM97gw=w426-h240-k-no
   address: Benzstraße 1, 45891 Gelsenkirchen-Ost, Deutschland
@@ -7319,6 +9738,31 @@
     - day: Mittwoch
       hours: 09:00 to 11:30
   distance: 43.3
+  scrapePrices:
+    prices:
+      - sqm: null
+        price: 9
+        teaser_price: null
+        teaser_months: null
+        comment: Small storage units, exact size not specified.
+      - sqm: 30
+        price: 19.99
+        teaser_price: null
+        teaser_months: null
+        comment: "Example 1: Suitable for a small apartment or WG room."
+      - sqm: 50
+        price: 19.99
+        teaser_price: null
+        teaser_months: null
+        comment: "Example 2: Suitable for a 1-2 room apartment."
+      - sqm: 80
+        price: 19.99
+        teaser_price: null
+        teaser_months: null
+        comment: "Example 3: Suitable for a 2-3 room apartment."
+    note: Prices are indicative and may vary. For exact pricing, contact the
+      Gelsenkirchen location. The €19.99 price seems to be a base or promotional
+      price for multiple sizes.
 - title: Granica Vermietung
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfGgV4zS6obG-hYLp28RQxy0FGiG07zLWexQHkw_OONOzMIUN4bMhmNoBmdFR_jlXhLEBfKHf3B5ovKoVtGEq1-HeviGjKA15cZ56IIbSGe8BR9Zk5vQd5x7Zm0YqpOxgDtx0xQFA=w408-h253-k-no
   address: Auf d. Heide 12, 44803 Bochum Süd, Deutschland
@@ -7433,6 +9877,65 @@
     - day: Mittwoch
       hours: 09:00 to 18:00
   distance: 43.91
+  scrapePrices:
+    prices:
+      - sqm: 14
+        price: 180
+        teaser_price: 90
+        teaser_months: 2
+        comment: null
+      - sqm: 17.5
+        price: 240
+        teaser_price: 120
+        teaser_months: 2
+        comment: null
+      - sqm: 26
+        price: 350
+        teaser_price: 175
+        teaser_months: 2
+        comment: null
+      - sqm: 26.5
+        price: 360
+        teaser_price: 180
+        teaser_months: 2
+        comment: null
+      - sqm: 30
+        price: 400
+        teaser_price: 200
+        teaser_months: 2
+        comment: null
+      - sqm: 30.5
+        price: 410
+        teaser_price: 205
+        teaser_months: 2
+        comment: null
+      - sqm: 31
+        price: 420
+        teaser_price: 210
+        teaser_months: 2
+        comment: null
+      - sqm: 38
+        price: 520
+        teaser_price: 260
+        teaser_months: 2
+        comment: null
+      - sqm: 39.5
+        price: 530
+        teaser_price: 265
+        teaser_months: 2
+        comment: null
+      - sqm: 45
+        price: 610
+        teaser_price: 305
+        teaser_months: 2
+        comment: null
+      - sqm: 47.5
+        price: 640
+        teaser_price: 320
+        teaser_months: 2
+        comment: null
+    note: The promo "50% sparen* Jetzt in den ersten 2 Monaten für Ihr Lager 50 %
+      Rabatt sichern!" applies to all listed prices.
 - title: Sirius Business Park Köln
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeWr1qUao9M4lNqc4E42_v-Fp6fAoE4nn0TRAON-r1RzCTmT_79VLREf6r4UlXB6pq2A79hjyiR-29erEFUfIVOZaxqTHtyd4HcvuaRwBuMtVSHBZG3wjIDAs13sTk4IjwiPw2dRg=w408-h272-k-no
   address: Wilhelm-Ruppert-Straße 38, 51147 Porz, Deutschland
@@ -7503,6 +10006,100 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 44.45
+  scrapePrices:
+    prices:
+      - sqm: 1.7
+        price: 62.99
+        teaser_price: 70
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 1.8
+        price: 66.59
+        teaser_price: 74
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 2
+        price: 73.79
+        teaser_price: 82
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 2.2
+        price: 80.99
+        teaser_price: 90
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 2.5
+        price: 90.89
+        teaser_price: 101
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 2.6
+        price: 94.49
+        teaser_price: 105
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 2.7
+        price: 97.19
+        teaser_price: 108
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 2.8
+        price: 100.79
+        teaser_price: 112
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 2.9
+        price: 104.39
+        teaser_price: 116
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 3.1
+        price: 109.79
+        teaser_price: 122
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 4.5
+        price: 127.99
+        teaser_price: 160
+        teaser_months: 1
+        comment: 20% discount
+      - sqm: 4.6
+        price: 128.79
+        teaser_price: 161
+        teaser_months: 1
+        comment: 20% discount
+      - sqm: 5.2
+        price: 155.69
+        teaser_price: 173
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 6.2
+        price: 171.89
+        teaser_price: 191
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 6.3
+        price: 173.69
+        teaser_price: 193
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 10.5
+        price: 208.49
+        teaser_price: 278
+        teaser_months: 1
+        comment: 25% discount
+      - sqm: 9.3
+        price: 234.89
+        teaser_price: 261
+        teaser_months: 1
+        comment: 10% discount
+      - sqm: 12.6
+        price: 253.29
+        teaser_price: 298
+        teaser_months: 1
+        comment: 15% discount
+    note: Prices are approximate and may change. The discount is applied for the
+      first month.
 - title: LAGERBOX Gelsenkirchen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLedvtwG5OY4wp-SyLStuG_m4mp696xgQzt61aj3fENWTJHHHQRxztg-BrdqIUEKP78GoCNKs1hGlmvqiyY4mdwviiGNp9HeYMnk92kaYm3TvnNPyG_NT_-b5f5tX5qzNzTqJg206E3bIm9s=w408-h306-k-no
   address: Ulrichstraße 2, 45891 Gelsenkirchen-Ost, Deutschland
@@ -7649,6 +10246,12 @@
     - day: Mittwoch
       hours: 06:00 to 22:00
   distance: 44.58
+  scrapePrices:
+    prices: []
+    note: No specific sizes and prices were found on the website. The page mentions
+      a starting price of 0.48 EUR per sqm per day and a promotion of 'rent 8
+      weeks, pay 4 weeks', but no detailed price list or unit sizes are
+      available.
 - title: maxi-garagen.de in Wassenberg
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdYqnFIK9xExhAHh-1eROElzIblkSz2uRx3X0Xp0BQbbnuSO_jS9yLHl_d4gJPVMnh7D0IJIo9hj1losVlLceDzCjWs1zySvGKhQJec62lvRFwNPr1Cfmbrbbb9cLgX2rGpnG4fJg=w408-h306-k-no
   address: Lehmkaul, 41849 Wassenberg, Deutschland
@@ -7742,6 +10345,11 @@
     - day: Mittwoch
       hours: 09:00 to 18:00
   distance: 45.17
+  scrapePrices:
+    prices: []
+    note: No specific self-storage unit sizes or prices were found on the provided
+      webpage. The page focuses on office, warehouse, and production spaces for
+      rent.
 - title: mylager | Self Storage | Bochum
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdhKIrF2ZSOVK7PRA6r7ZdfQJTujCeMWFdGbFYM2ZXjzAD1gAdn1IgUipz0GShLxoy8oY7zj7uFHQSuMiFhsPXR9y8ov0AfHnBuRmdGmX0rxLwXC3HAqt_kCbhFS5rIgkreYLAFCQ=w408-h272-k-no
   address: Herner Str, Verkehrsstraße 299, 44809 Bochum, Deutschland
@@ -8039,6 +10647,9 @@
     - day: Mittwoch
       hours: 07:00 to 22:00
   distance: 46.46
+  scrapePrices:
+    prices: []
+    note: No prices were found for self-storage units in Alpen.
 - title: Space Plus Selfstorage - Lagerraum mieten Hagen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLewvHDtGnwEOhYpgK09kcwJphCD6MkPsBLyAzYX7y9HtCwa4-diSe8Zem5jS_pWs-kU5G0cOHY3kk7nwTUXklHEArVC2mRPuanuCPeniAYCRLpPWOuiRBsngUQ6_WalHYdVNUOW=w408-h272-k-no
   address: Kölner Str. 65, 58135 Hagen, Deutschland
@@ -8308,6 +10919,11 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 48.19
+  scrapePrices:
+    prices: []
+    note: Specific storage unit sizes and their monthly prices are not listed on the
+      website. Only a starting price for garages (starting from 249,90 €/month)
+      with a size range (26m²-104m²) is available.
 - title: H + R Mietgaragen GmbH & Co. KG
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcZuM1vv1atlf-mRJLXc86zbEukCCoWn0K7zDwTNxf3meXbMwRRVgH9iBk9eBUlNkP8ZExrLmLU6DmWjpUYkFXqiMPjk1b3_HUwGIgYuiHwkVFcqZ2k7OTDcyKHChcMkOsHr73V=w408-h272-k-no
   address: Otto-Hahn-Straße 1, 46569 Hünxe-Bucholtwelmen, Deutschland
@@ -8346,6 +10962,75 @@
     - day: Mittwoch
       hours: 15:00 to 18:00
   distance: 48.27
+  scrapePrices:
+    prices:
+      - sqm: 27
+        price: 202.9
+        teaser_price: null
+        teaser_months: null
+        comment: Garage Typ A. Includes access chip, ancillary costs & flat rate
+          electricity up to 10kWh/month.
+      - sqm: 53
+        price: 405.79
+        teaser_price: null
+        teaser_months: null
+        comment: Garage Typ AA. Includes access chip, ancillary costs & flat rate
+          electricity up to 10kWh/month.
+      - sqm: 24
+        price: 181.33
+        teaser_price: null
+        teaser_months: null
+        comment: Garage Typ B. Includes access chip, ancillary costs & flat rate
+          electricity up to 10kWh/month.
+      - sqm: 48
+        price: 362.66
+        teaser_price: null
+        teaser_months: null
+        comment: Garage Typ BB. Includes access chip, ancillary costs & flat rate
+          electricity up to 10kWh/month.
+      - sqm: 30
+        price: 224.46
+        teaser_price: null
+        teaser_months: null
+        comment: Garage Typ C. Includes access chip, ancillary costs & flat rate
+          electricity up to 10kWh/month.
+      - sqm: 60
+        price: 448.92
+        teaser_price: null
+        teaser_months: null
+        comment: Garage Typ CC. Includes access chip, ancillary costs & flat rate
+          electricity up to 10kWh/month.
+      - sqm: 54
+        price: 405.79
+        teaser_price: null
+        teaser_months: null
+        comment: Garage Typ D. Includes access chip, ancillary costs & flat rate
+          electricity up to 10kWh/month.
+      - sqm: 108
+        price: 811.58
+        teaser_price: null
+        teaser_months: null
+        comment: Garage Typ DD. Includes access chip, ancillary costs & flat rate
+          electricity up to 10kWh/month.
+      - sqm: 39
+        price: 303.53
+        teaser_price: null
+        teaser_months: null
+        comment: Garage Typ E. Includes access chip, ancillary costs & flat rate
+          electricity up to 10kWh/month.
+      - sqm: 51
+        price: 384.23
+        teaser_price: null
+        teaser_months: null
+        comment: Garage Typ F. Includes access chip, ancillary costs & flat rate
+          electricity up to 10kWh/month.
+      - sqm: 14
+        price: 145
+        teaser_price: null
+        teaser_months: null
+        comment: 20ft Sea Container. Excludes electricity and lighting.
+    note: Prices shown are per month and do not include VAT for business customers.
+      Some units are currently occupied and available via waiting list.
 - title: Storebox - Dein Lager nebenan
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdzjj6CrENda0HlDndhAhmEV6rolPXxAmK5P5Jxt1tMsry1onzaFAuG0jSEQMhva8OUN3XH_rfcz0hYmnToXY70ihbGHMXnzBtfZkzmEADAzATwyXgr43JM7Ek7nODC9bQy1JSI=w408-h272-k-no
   address: Kölner Landstraße 6-10, 52351 Düren, Deutschland
@@ -8498,6 +11183,26 @@
     - day: Mittwoch
       hours: 09:00 to 17:30
   distance: 48.72
+  scrapePrices:
+    prices:
+      - sqm: 3
+        price: null
+        teaser_price: 19.99
+        teaser_months: null
+        comment: Starting price per month. Contact for exact pricing.
+      - sqm: 5
+        price: null
+        teaser_price: 19.99
+        teaser_months: null
+        comment: Starting price per month. Contact for exact pricing.
+      - sqm: 10
+        price: null
+        teaser_price: 19.99
+        teaser_months: null
+        comment: Starting price per month. Contact for exact pricing.
+    note: Specific prices for each unit size are not listed on the website. Contact
+      the location directly for exact pricing. Prices start from 19.99
+      EUR/month.
 - title: Selfstorage Hagen
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=h0t2PeDdq-ehd0lzsjQnYA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=246.91911&pitch=0&thumbfov=100
   address: Rehstraße 10- 12, 58089 Hagen, Deutschland
@@ -8568,6 +11273,28 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 49.29
+  scrapePrices:
+    prices:
+      - comment: null
+        price: 25.19
+        sqm: 0.8
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 109.59
+        sqm: 5.7
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 188.99
+        sqm: 9.8
+        teaser_months: null
+        teaser_price: null
+    note: The prices listed are discounted prices. For Abteil 22, the original price
+      is 28.00 EUR/Mon with a 10% discount, resulting in 25.19 EUR/Mon. For
+      Abteil 23, the original price is 137.00 EUR/Mon with a 20% discount,
+      resulting in 109.59 EUR/Mon. For Abteil 29, the original price is 210.00
+      EUR/Mon with a 10% discount, resulting in 188.99 EUR/Mon.
 - title: Blaue Boxen Self Storage Troisdorf
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcjkq3Ri78RTkWfcmzr7nqrA8OmMdarDHEuHheXVUGLd6FEzkq9n50UAB3jzej2HBFCRjvjPoEdYr1X-G7Hf14daonJwqWuBTvs5Y9QkGIToT2-NN46AEy_tU1ED4wjZSchcjrY2w=w408-h272-k-no
   address: Mottmannstraße 1-3, 53842 Troisdorf, Deutschland
@@ -8676,6 +11403,20 @@
       - day: Mittwoch
         hours: 24 Stunden geöffnet
   distance: 49.98
+  scrapePrices:
+    prices:
+      - sqm: 13.9
+        price: 99
+        teaser_price: null
+        teaser_months: null
+        comment: Includes 19% VAT.
+      - sqm: 28.3
+        price: 178.5
+        teaser_price: null
+        teaser_months: null
+        comment: Includes 19% VAT.
+    note: "Prices are given in EUR per month and include 19% VAT. A deposit is
+      required: EUR 150 for size L and EUR 200 for size XL."
 - title: Storage24
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLe8pUlj7LA91M5LMLAE79it4NgDR9wz8tOVY9LCGHXP2gtBF5fOWMl95uV7Xjl6LNeZZwfwu1y6rvR0gFeEe9EUo2yemhW1GOPxyB4oC045Hfxf_3daZqVlfYIRBy2wQQA1r1-Q=w408-h272-k-no
   address: Bonner Str. 45, 53919 Weilerswist, Deutschland
@@ -8714,6 +11455,50 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 50.19
+  scrapePrices:
+    prices:
+      - comment: The price is per 4 weeks, not per month. Assuming 4 weeks = 1 month for
+          calculation.
+        price: 385
+        sqm: 28
+      - comment: The price is per 4 weeks, not per month. Assuming 4 weeks = 1 month for
+          calculation.
+        price: 385
+        sqm: 28
+      - comment: The price is per 4 weeks, not per month. Assuming 4 weeks = 1 month for
+          calculation.
+        price: 405
+        sqm: 32
+      - comment: The price is per 4 weeks, not per month. Assuming 4 weeks = 1 month for
+          calculation.
+        price: 405
+        sqm: 32
+      - comment: The price is per 4 weeks, not per month. Assuming 4 weeks = 1 month for
+          calculation.
+        price: 570
+        sqm: 56
+      - comment: The price is per 4 weeks, not per month. Assuming 4 weeks = 1 month for
+          calculation.
+        price: 305
+        sqm: 28
+      - comment: The price is per 4 weeks, not per month. Assuming 4 weeks = 1 month for
+          calculation.
+        price: 305
+        sqm: 28
+      - comment: The price is per 4 weeks, not per month. Assuming 4 weeks = 1 month for
+          calculation.
+        price: 305
+        sqm: 32
+      - comment: The price is per 4 weeks, not per month. Assuming 4 weeks = 1 month for
+          calculation.
+        price: 305
+        sqm: 32
+      - comment: The price is per 4 weeks, not per month. Assuming 4 weeks = 1 month for
+          calculation.
+        price: 305
+        sqm: 56
+    note: Prices are listed per 4 weeks and need to be converted to monthly prices.
+      Some unit sizes are listed as 'unavailable'.
 - title: Lagerhalle Görres
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=DjRiqfTqN-6bQWla2gfOdA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=301.8316&pitch=0&thumbfov=100
   address: An d. Seidenweberei 27a, 47608 Geldern-Walbeck, Deutschland
@@ -8907,6 +11692,27 @@
     - day: Mittwoch
       hours: 08:00 to 17:00
   distance: 51.53
+  scrapePrices:
+    prices:
+      - comment: Price per 4 weeks. 1 m³ is 6.60€/week.
+        price: 26.4
+        sqm: 0.5
+      - comment: Price per 4 weeks. 1 m³ is 72.00€ / 4 weeks.
+        price: 72
+        sqm: 1.5
+      - comment: Price per 4 weeks. 1 m³ is 125.40€ / 4 weeks.
+        price: 125.4
+        sqm: 2.5
+      - comment: Price per 4 weeks. 1 m³ is 182.40€ / 4 weeks.
+        price: 182.4
+        sqm: 3.5
+      - comment: Price per 4 weeks. 1 m³ is 226.80€ / 4 weeks.
+        price: 226.8
+        sqm: 4.5
+      - comment: Price per 4 weeks. 1 m³ is 280.80€ / 4 weeks.
+        price: 280.8
+        sqm: 5.5
+    note: Prices are per 4 weeks, not monthly. sqm is approximate based on 2m height.
 - title: XXL Lagerpark
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdIi_YmfEfNbB7ToafiRjR6e9V8-b9uC3jK4IdxH9KUaQWQ4bHiQ14sSDTw29hPo2upsKEBWDKKx5-mPQNS6K-a3rEXVbnvDp8KE4CtJdrNUgmuN_W2ifrRqiyTkjufRyZaGqIDsw=w408-h272-k-no
   address: Carl-Still-Straße 11-15, 45659 Recklinghausen, Deutschland
@@ -9176,6 +11982,29 @@
     fiveStar: 2
   openingHours: []
   distance: 52.48
+  scrapePrices:
+    prices:
+      - sqm: 32.4
+        price: 147
+        teaser_price: null
+        teaser_months: null
+        comment: Typ A, exkl. MwSt.
+      - sqm: 24.38
+        price: 100
+        teaser_price: null
+        teaser_months: null
+        comment: Typ B, exkl. MwSt.
+      - sqm: 40
+        price: 179
+        teaser_price: null
+        teaser_months: null
+        comment: Typ C, exkl. MwSt.
+      - sqm: 80
+        price: 358
+        teaser_price: null
+        teaser_months: null
+        comment: Typ C Doppelgarage, exkl. MwSt.
+    note: Prices are exclusive of VAT. sqm calculated from width x depth.
 - title: Weseler-Grossgaragen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdA987sXo5OZygtTbmX-KkzCI1sZ0AMgIjzc1WW5m5xoCVVKcBvMU87TYF6Bv9kXRTyFNs77OFXod0B1nDVJJvNlvfD83ov6E-ofVtQOpLhB4gVcTG2oXAc0gGuDt5tO2cx11c=w408-h271-k-no
   address: Schepersweg 63, 46485 Wesel, Deutschland
@@ -9394,6 +12223,10 @@
     - day: Mittwoch
       hours: 08:00 to 17:00
   distance: 53.09
+  scrapePrices:
+    prices: []
+    note: Prices not found on the website or in search results. StorangeBOX may
+      offer custom pricing based on volume and services.
 - title: Lager Inn
   imageUrl: null
   address: Werner-von-Siemens-Straße, 46485 Wesel, Deutschland
@@ -9418,6 +12251,9 @@
     fiveStar: 2
   openingHours: []
   distance: 53.24
+  scrapePrices:
+    prices: []
+    note: No prices found on the provided website.
 - title: Storebox - Dein Lager nebenan
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfklXhQWwjnCoZQD1LwfJ0f3wf8h_Ww-9R6WD1w3jHa9ONnYI8crhGlB0njBIK85X4XEY_460SLPPi1EW-hhLgyEXjszpwFe1gScOfBtMl75YaB0DN_r6Djxs4baA0f-Qi-JVg=w408-h272-k-no
   address: Dortmunder Str. 4, 44575 Castrop-Rauxel, Deutschland
@@ -9487,6 +12323,9 @@
     - day: Mittwoch
       hours: 07:00 to 17:00
   distance: 53.45
+  scrapePrices:
+    prices: []
+    note: No prices found on the page.
 - title: Blaue Boxen Self Storage Sankt Augustin
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLf27gqzSZH4OvsZrsYqasn8esT24ciWuCHc_fBvOrjqfHhOQT4-0zmptiUtVU5lBXKG0g8cWtm6zbIz8yUYd8_1xlNthmH5MBp7ExkXQKJ3lg5mFLnDzkhIylYJ_vQo4HU9M4w=w408-h272-k-no
   address: Gutenbergstraße 1- 3, 53757 Sankt Augustin, Deutschland
@@ -9591,6 +12430,37 @@
   reviewsCount: null
   openingHours: []
   distance: 53.76
+  scrapePrices:
+    prices:
+      - comment: All rental prices are net plus a €5 electricity flat rate and 19% VAT.
+        price: 76
+        sqm: 7
+      - comment: All rental prices are net plus a €5 electricity flat rate and 19% VAT.
+        price: 90
+        sqm: 8.5
+      - comment: All rental prices are net plus a €5 electricity flat rate and 19% VAT.
+        price: 105
+        sqm: 12
+      - comment: All rental prices are net plus a €5 electricity flat rate and 19% VAT.
+        price: 133
+        sqm: 15
+      - comment: All rental prices are net plus a €5 electricity flat rate and 19% VAT.
+        price: 139
+        sqm: 16
+      - comment: All rental prices are net plus a €5 electricity flat rate and 19% VAT.
+        price: 146
+        sqm: 16
+      - comment: All rental prices are net plus a €5 electricity flat rate and 19% VAT.
+        price: 167
+        sqm: 19
+      - comment: All rental prices are net plus a €5 electricity flat rate and 19% VAT.
+        price: 243
+        sqm: 22
+      - comment: All rental prices are net plus a €5 electricity flat rate and 19% VAT.
+        price: 254
+        sqm: 29
+    note: Prices are net and do not include VAT and electricity. Minimum rental
+      period is 6 months.
 - title: Blaue Boxen Self Storage Köln/Bonn
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcOQHQfIepsLRXpdfixKCKBPVQHYMQ3kwj5JpBv8stJYw1hEFzKAK5zLbvUYeQY7-dqCKshrH_N4n_jGNMWHwWe2KLJihR7e0TPeXpWO_ZTdYH3E0PmaaQaFC2ULYa03D71Et0=w408-h283-k-no
   address: Am bhf 21, 53757 Sankt Augustin-Menden, Deutschland
@@ -9707,6 +12577,50 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 53.97
+  scrapePrices:
+    prices:
+      - sqm: 1.1
+        price: 32.39
+        teaser_price: 36
+        teaser_months: 1
+        comment: 10% discount applied
+      - sqm: 1.2
+        price: 35.09
+        teaser_price: 39
+        teaser_months: 1
+        comment: 10% discount applied
+      - sqm: 1.1
+        price: 35.99
+        teaser_price: 40
+        teaser_months: 1
+        comment: 10% discount applied, original volume 3.1 m³ (height 2.8m)
+      - sqm: 1.2
+        price: 38.69
+        teaser_price: 43
+        teaser_months: 1
+        comment: 10% discount applied, original volume 3.4 m³ (height 2.8m)
+      - sqm: 1.5
+        price: 47.69
+        teaser_price: 53
+        teaser_months: 1
+        comment: 10% discount applied, original volume 4.2 m³ (height 2.8m)
+      - sqm: 2.7
+        price: 80.09
+        teaser_price: 89
+        teaser_months: 1
+        comment: 10% discount applied, original volume 7.6 m³ (height 2.8m)
+      - sqm: 4.8
+        price: 114.39
+        teaser_price: 143
+        teaser_months: 1
+        comment: 20% discount applied, original volume 13.4 m³ (height 2.8m)
+      - sqm: 5
+        price: 118.39
+        teaser_price: 148
+        teaser_months: 1
+        comment: 20% discount applied, original volume 14 m³ (height 2.8m)
+    note: Prices listed are discounted rates. The original monthly prices are
+      available in the teaser_price field.
 - title: RIDEGO Garagenpark Swisttal Heimerzheim XXL Garagen und Garagen mieten
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfCQ37AWopmotd6k3cJgPrkYpCVCWSUSoGqymIb3YHPzLSnhKnHRVJnDZqLWgBULOIw-IBv-wcB4i5xjlc7WNq1wXkc7qwHB51Jh4HBlclQDiSH5GAUh2WOd6F1w8ESC2dFAD8N=w633-h240-k-no
   address: Breniger Str. 44, 53913 Swisttal-Heimerzheim, Deutschland
@@ -9815,6 +12729,16 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 54.21
+  scrapePrices:
+    prices:
+      - comment: The rent increases by €20 in the 7th month.
+        price: 119
+        teaser_months: 1
+        teaser_price: 1
+        sqm: null
+    note: The website mentions a 15m² storage container for €119/month, with a
+      teaser price of €1 for the first month. The rent increases by €20 in the
+      7th month. No other sizes or prices were found.
 - title: Centralgaragen Dorsten
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeiuAm_JO-aluOwBlOsbvRookJLZ7U81FrNey7MJElqWuv0XDIJRSOFiYy4Z24C8ZitvJMTNIg3_Ws_OXDyXulTn3yUJ4pNZRgVeq-YzLmB71Jd_Eb5Xke6zR8p4dx7dbyGCwUV=w408-h306-k-no
   address: Marienstraße 33, 46284 Dorsten-Hervest, Deutschland
@@ -9948,6 +12872,14 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 54.62
+  scrapePrices:
+    prices:
+      - sqm: 6.5
+        price: 191
+        teaser_price: null
+        teaser_months: null
+        comment: "Volume: 16.9 m³"
+    note: No other sizes or prices found.
 - title: DeineBox
   imageUrl: null
   address: Zeppelinstraße 3, 47623 Kevelaer, Deutschland
@@ -10048,6 +12980,70 @@
     - day: Mittwoch
       hours: 06:00 to 22:00
   distance: 54.8
+  scrapePrices:
+    prices:
+      - sqm: 1
+        price: 25.19
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 28,00 EUR/Mon"
+      - sqm: 1.4
+        price: 44.39
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 74,00 EUR/Mon"
+      - sqm: 0.9
+        price: 45.89
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 51,00 EUR/Mon"
+      - sqm: 1.5
+        price: 46.79
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 78,00 EUR/Mon"
+      - sqm: 1.8
+        price: 55.79
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 93,00 EUR/Mon"
+      - sqm: 2.4
+        price: 57.99
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 116,00 EUR/Mon"
+      - sqm: 2.5
+        price: 59.49
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 119,00 EUR/Mon"
+      - sqm: 2.6
+        price: 61.49
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 123,00 EUR/Mon"
+      - sqm: 2.7
+        price: 62.99
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 126,00 EUR/Mon"
+      - sqm: 2.8
+        price: 64.49
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 129,00 EUR/Mon"
+      - sqm: 4
+        price: 102.59
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 171,00 EUR/Mon"
+      - sqm: 6.5
+        price: 143.39
+        teaser_price: null
+        teaser_months: null
+        comment: "Original price: 239,00 EUR/Mon"
+    note: Prices reflect a -10% to -50% discount. The actual discount for each unit
+      is specified in the original price comments.
 - title: Shurgard Self Storage Bonn Brühler
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLc1uPciMleDjKrD2roqae0-5irNeDwE_Iy501f6550iwJ2ErSuQpl2f5j9eZSMtNVgaG92Q8wKWjGIZknoGX8ItPHEeON8Da8szwAMhpoSonJUKATfA4eVyTYqRRv6bDbnRgGcVqgStN54=w426-h240-k-no
   address: Brühler Str. 5, 53119 Bonn, Deutschland
@@ -10384,6 +13380,25 @@
     fiveStar: 1
   openingHours: []
   distance: 56.1
+  scrapePrices:
+    prices:
+      - comment: The size is listed in m², which is a direct measure of floor area.
+          Prices are monthly.
+        price: 64
+        sqm: 3
+      - comment: The size is listed in m², which is a direct measure of floor area.
+          Prices are monthly.
+        price: 124
+        sqm: 6
+      - comment: The size is listed in m², which is a direct measure of floor area.
+          Prices are monthly.
+        price: 179
+        sqm: 9
+      - comment: The size is listed in m², which is a direct measure of floor area.
+          Prices are monthly.
+        price: 229
+        sqm: 12
+    note: Prices found on the website.
 - title: Containerlager West
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLf_VC6rKG0ERxIxF0nMnxIQ-ROPt9nOuBnCK8jBh2fAsAGQK6qnPRotNHKma8PXp8knJzxAUHniWaHev4441Pp9B8x2IifWj7AmnYuErOQ0EgIHTBDuJK_CLP5PVAxlel7tgvL-Gg=w426-h240-k-no
   address: Auerbachstraße 21, 52249 Eschweiler-Röhe, Deutschland
@@ -10586,6 +13601,9 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 56.65
+  scrapePrices:
+    prices: []
+    note: No prices were found on the website.
 - title: Lager Euskirchen - Sofort Umzug Kleen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdCwH0OH29FWf6d6G70QR02oA_ng-vm3fWTCA0Ka4b7YzZe5WRjFNsuscZdBhQHM2Jwexwdmi7nbO_BNoDFA9mdQM2VeOvy_N3-bbDhVabNSG8yXzSvDLWeIlIu0SBwlml12mc=w408-h304-k-no
   address: Vasco-Da-Gama-Straße 4, 53881 Euskirchen, Deutschland
@@ -10860,6 +13878,10 @@
     - day: Mittwoch
       hours: 08:00 to 18:00
   distance: 57.64
+  scrapePrices:
+    prices: []
+    note: No self-storage unit sizes and prices found for Wiehl. The available links
+      lead to error pages or state unavailability.
 - title: Lagercontainer.rent
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=VFzseo-49pvnMKchtd263A&cb_client=search.gws-prod.grass&w=408&h=240&yaw=327.13858&pitch=0&thumbfov=100
   address: Gräwenkolkstraße, 45770 Marl, Deutschland
@@ -11005,6 +14027,121 @@
       - day: Mittwoch
         hours: 08:00–17:00
   distance: 58.62
+  scrapePrices:
+    prices:
+      - sqm: 1
+        price: 28.4
+        teaser_price: 14.2
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 2
+        price: 43.52
+        teaser_price: 21.76
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 3
+        price: 56.72
+        teaser_price: 28.36
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 4
+        price: 69.99
+        teaser_price: 35
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 5
+        price: 79.5
+        teaser_price: 39.75
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 6
+        price: 88.94
+        teaser_price: 44.47
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 7
+        price: 103.96
+        teaser_price: 51.98
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 8
+        price: 117.3
+        teaser_price: 58.65
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 9
+        price: 130.5
+        teaser_price: 65.25
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 10
+        price: 143.76
+        teaser_price: 71.88
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 11
+        price: 157
+        teaser_price: 78.49
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 12
+        price: 170.24
+        teaser_price: 85.12
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 13
+        price: 189.17
+        teaser_price: 94.58
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 14
+        price: 202.49
+        teaser_price: 101.24
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 15
+        price: 215.8
+        teaser_price: 107.9
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 16
+        price: 229.12
+        teaser_price: 114.56
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 17
+        price: 242.31
+        teaser_price: 121.15
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 18
+        price: 255.7
+        teaser_price: 127.85
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 19
+        price: 269.1
+        teaser_price: 134.55
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 20
+        price: 282.5
+        teaser_price: 141.25
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 25
+        price: 353.5
+        teaser_price: 176.75
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+      - sqm: 30
+        price: 424.32
+        teaser_price: 212.16
+        teaser_months: 1
+        comment: Converted from 4-week pricing, assuming 1 month teaser discount.
+    note: Prices are converted from 4-week rates to monthly rates. The teaser price
+      applies for the first month with a 50% new customer discount. The ongoing
+      monthly price is double the teaser price.
 - title: Storebox - Dein Lager nebenan
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLclPA_cXxAZRYAVPWHM-hVYWP9KvFQheprzu7mIVkNwxxcxBw0sSScGf6FCOKiqkt5LaOvDmx0fsYem-wbWjrnjI7jSJFz4qNw3hjA11M6Je0HJyNjFm8n1o_Xp2Z-6XXUEu2-4GA=w408-h272-k-no
   address: Mengeder Str. 708, 44359 Mengede, Deutschland
@@ -11119,6 +14256,9 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 59.17
+  scrapePrices:
+    prices: []
+    note: No specific unit sizes and prices found on the page.
 - title: Garagenpark Eschweiler
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeP8wMcQJd3Y7W1gmzoRWdK4yvJ9hB0tB2GfsyTAz2LP0z8YMpvyANZSHL6VhMVwjnjGraUsPXH5fTRITC8LHUY-6dwQfqktKFcJ8WFfn4ZxaGbyyMOvSEWc2SwmpkCUkqb4G8yIg=w408-h270-k-no
   address: Kiefernweg 10, 52249 Eschweiler, Deutschland
@@ -11173,6 +14313,15 @@
       - day: Mittwoch
         hours: 24 Stunden geöffnet
   distance: 59.17
+  scrapePrices:
+    prices:
+      - sqm: 28
+        price: 190
+        teaser_price: null
+        teaser_months: null
+        comment: Price is net, excluding ancillary costs. Units can be combined to 56m²
+          or 112m².
+    note: No teaser prices or discounts were found.
 - title: XXL-Lager & Garagenpark OE
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcJEbYANRX-rOgFVEW4n3mYSF_YkqBM5UjkPdxh3I9uck6HO7CYaSnfSoGgcByQ-_MIaQbTFayzSEQ8ZRkFBNlRhVfXWH6Lr8gUyVJczJfHUSVUFb3JAsf8xGSlL90STMc_QSX1=w426-h240-k-no
   address: Schultenstraße 35, 45739 Oer-Erkenschwick, Deutschland
@@ -11211,6 +14360,15 @@
     - day: Mittwoch
       hours: 09:00 to 17:00
   distance: 59.21
+  scrapePrices:
+    prices:
+      - sqm: 39.6
+        price: 273.7
+        teaser_price: null
+        teaser_months: null
+        comment: "Gross monthly rent including electricity flat rate and VAT. Deposit:
+          €660.00."
+    note: ""
 - title: Der Lagerkönig
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfUHqkQ9KrZakGLX2ESHS2oF4DhfzWxs08V734TtrGj-Mo5c8eHlbob9c-jw3RFVy7OqhH-I9IujN3AAnc0SgBM8vWHpi5mHC6eZ6c5tWwuNpXLiDXGY0v-Oall4M8x9t9LIPIP=w408-h272-k-no
   address: Kiefernweg 3, 52249 Eschweiler, Deutschland
@@ -11343,6 +14501,39 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 59.47
+  scrapePrices:
+    prices:
+      - sqm: 0.6
+        price: 24
+        teaser_price: 17.99
+        teaser_months: 1
+        comment: The starting price of 17.99 EUR/month is for the first month.
+      - sqm: 1.4
+        price: 47
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 1.5
+        price: 49
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 1.7
+        price: 53
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 1.8
+        price: 55
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 3.5
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: 3.5m² size is available but the price is not specified.
+    note: Some sizes are available but the prices are not specified.
 - title: StorangeBOX Dortmund
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2-N0ht8-Mksk_GOf1wsNiA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=89.54557&pitch=0&thumbfov=100
   address: Gut-Heil-Straße 22d, 44145 Dortmund-Innenstadt-Nord, Deutschland
@@ -11412,6 +14603,11 @@
     - day: Mittwoch
       hours: 08:00 to 17:00
   distance: 59.96
+  scrapePrices:
+    prices: []
+    note: No specific storage unit sizes and prices were found on the website. The
+      website mentions transport and storage services but does not detail unit
+      dimensions or monthly costs.
 - title: Storebox - Dein Lager nebenan
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeMDYjIZIg4ET7aEHOvn2nB6fKRUU4WadZvRYxroq5Wpy-3LCR5SUQQhrQssAeDTvo1wfFal7PnuU-kOo7-nvG701-ukUyksgi8aMiZfVQ7ehS-YT8a5lHqg9RMmuaBmDVKTFXwUA=w408-h272-k-no
   address: Spiegelstraße 15, 53879 Euskirchen, Deutschland
@@ -11450,6 +14646,109 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 60.02
+  scrapePrices:
+    prices:
+      - sqm: 0.9
+        price: 25.89
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 0.9
+        price: 25.89
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 1
+        price: 28.69
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 1
+        price: 28.69
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 1.2
+        price: 34.29
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 1.2
+        price: 34.29
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 1.3
+        price: 36.39
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 1.5
+        price: 41.99
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 1.6
+        price: 44.79
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 1.7
+        price: 46.89
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 2
+        price: 54.59
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 2.1
+        price: 56.69
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 2.1
+        price: 56.69
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 2.1
+        price: 56.69
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 2.2
+        price: 59.49
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 2.4
+        price: 63.69
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 2.5
+        price: 65.79
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 2.5
+        price: 66.49
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 2.7
+        price: 70.69
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+      - sqm: 2.7
+        price: 70.69
+        teaser_price: null
+        teaser_months: null
+        comment: Sondergröße
+    note: Prices are after a 30% discount.
 - title: Self-Storage Lager Container Dortmund Mieten
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLd4HKF8cvAbn7zExWIkAUUhuiediXw3xdMTbyvgy_FXvS42Yj4aKsDKz1o8HG5g-Imux-CS9oa-kkifTJqpVursOXLSjpz-RL370xgccWN6fmszccaLwYXW75qcQa69I_kQt2CPmibifrY=w408-h408-k-no
   address: Evinger Str. 60, 44145 Eving, Deutschland
@@ -11481,6 +14780,9 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 60.22
+  scrapePrices:
+    prices: []
+    note: No prices found.
 - title: August Mülker Umzugsunternehmen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdxSnXo-Hd8Uo7EUsjYXbJvq9Ql0Rrb4uxoDoISfrvd-NamLbB_MM2qKpIZnVpvH1WIgSu249Nl0lgDBFurbozx3VKzRZvnFNnzKHkmWa1pqwQ2zZDc3LqwDeer0IvsgMCptptR=w408-h272-k-no
   address: Burgholzstraße 149, 44145 Dortmund-Innenstadt-Nord, Deutschland
@@ -11649,6 +14951,24 @@
     - day: Mittwoch
       hours: 07:00 to 16:00
   distance: 60.44
+  scrapePrices:
+    prices:
+      - comment: XXL-Container Basic
+        price: 80
+        sqm: 13.9
+      - comment: XXL-Container Standard
+        price: 110
+        sqm: 13.9
+      - comment: XXL-Container Premium
+        price: 120
+        sqm: 13.9
+      - comment: L-Container
+        price: 50
+        sqm: 4.8
+      - comment: XL-Container
+        price: 80
+        sqm: 6.7
+    note: ""
 - title: Space Plus Selfstorage - Lagerraum mieten Dortmund
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcHDeChGvZosbXDPWCoz3bSCitD6PCGTMNmOud6kWaInbFfy5t1QatCwjB_8KaCji5Ud02SCzwL5ZAWtdOsu4_J5mhO-hqByRRiWhiASCacKJkEWPapAc2n0L8ApNWJv8hoGJ7iltgC1UWV=w408-h306-k-no
   address: Bornstraße 195, 44145 Dortmund, Deutschland
@@ -11703,6 +15023,106 @@
       - day: Mittwoch
         hours: 06:00–23:00
   distance: 60.49
+  scrapePrices:
+    prices:
+      - sqm: 1
+        price: 20.95
+        teaser_price: 10.47
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 1.5
+        price: 23.95
+        teaser_price: 11.97
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 2
+        price: 34.95
+        teaser_price: 17.47
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 2.5
+        price: 45.95
+        teaser_price: 22.97
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 3
+        price: 45.95
+        teaser_price: 22.97
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 3.5
+        price: 59.95
+        teaser_price: 29.97
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 4
+        price: 65.95
+        teaser_price: 32.97
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 5
+        price: 75.95
+        teaser_price: 37.97
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 6
+        price: 76.95
+        teaser_price: 38.47
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 7
+        price: 102.95
+        teaser_price: 51.47
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 8
+        price: 115.95
+        teaser_price: 57.97
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 9
+        price: 118.95
+        teaser_price: 59.47
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 10
+        price: 128.95
+        teaser_price: 64.47
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 11.5
+        price: 178.95
+        teaser_price: 89.47
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 12
+        price: 181.95
+        teaser_price: 90.97
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 14.5
+        price: 223.95
+        teaser_price: 111.97
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 15
+        price: 230.95
+        teaser_price: 115.47
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 16
+        price: 244.95
+        teaser_price: 122.47
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+      - sqm: 20
+        price: 283.95
+        teaser_price: 141.97
+        teaser_months: 12
+        comment: Prices are for 4 weeks, weekly prices are approximate.
+    note: Prices are listed per 4 weeks and include a 50% introductory discount for
+      the first 12 weeks. The 'Regulärer Preis ab' column indicates the price
+      after the introductory offer.
 - title: storemore Self Storage Dortmund
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeh5kQn0ofsfZgThVVF3ZUMCIi9yxRfvYoYSo88Hauog0pxv_Vwfi0r5BsxndGZrx6frk7wceORGDl_57o0ISHCm7fmkypnw6s9y-BYA0bD0PVuK25VttHRXGyxvNyr9UwmrQLmbQ2Sz4Ml=w408-h271-k-no
   address: Bornstraße 245, 44145 Dortmund-Innenstadt-Nord, Deutschland
@@ -11855,6 +15275,30 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 60.9
+  scrapePrices:
+    prices:
+      - comment: Approx. 14 sqm
+        price: 199
+        sqm: 14
+      - comment: Approx. 24 sqm
+        price: 231
+        sqm: 24
+      - comment: Approx. 29 sqm
+        price: 259
+        sqm: 29
+      - comment: Approx. 31 sqm
+        price: 286
+        sqm: 31
+      - comment: Approx. 55 sqm
+        price: 507
+        sqm: 55
+      - comment: Approx. 79 sqm
+        price: 688
+        sqm: 79
+    note: "Prices include ancillary costs, access card and a basic electricity flat
+      rate (up to 10 kWh). A deposit is required. Discounts are available for
+      longer rental periods: 5% off for 6+ months, 10% off for 12+ months. For
+      commercial customers, 19% VAT will be added."
 - title: MEGA Mietpark Datteln
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLffZbg6JamniB3c7MyMFHgV4ipfBqiOZuIqCLcaBu2wT_3T30uXK7pEx3A0wwEQJ1mgrjGHrQqcDGvmdiSJ8IwS0rgD-QZdeySCFIPmqb52vvWWUjPdw2VUnLG0BoRG4IM0nOYapA=w426-h240-k-no
   address: In den Erlen 23, 45711 Datteln, Deutschland
@@ -11969,6 +15413,54 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 61.42
+  scrapePrices:
+    prices:
+      - sqm: 28
+        price: 255
+        teaser_price: null
+        teaser_months: null
+        comment: Price is per 4 weeks.
+      - sqm: 28
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: 28 m² high, first rent free. Price is per 4 weeks.
+      - sqm: 56
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: Only 2 available. Price is per 4 weeks.
+      - sqm: 56
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: 56 m² high, currently unavailable. Price is per 4 weeks.
+      - sqm: 84
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: Currently unavailable. Price is per 4 weeks.
+      - sqm: 112
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: Currently unavailable. Price is per 4 weeks.
+      - sqm: 28
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: 28 m² Garage, currently unavailable. Price is per 4 weeks.
+      - sqm: 56
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: 56 m² Garage, currently unavailable. Price is per 4 weeks.
+      - sqm: 56
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: 56 m² Lager, currently unavailable. Price is per 4 weeks.
+    note: Prices are stated as per 4 weeks, not monthly. Some units are unavailable.
 - title: Garagenpark Euskirchen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcPQgtuy6Z6IEHdFpdZqFuLbS4vYIAB33s3-5GuELlz-j6M_w5DIBu7_e6R743ja-V8uL0z_rPiEKHyJFZHSdFrCunz_z4YxzzmHnC_2yOO0oM-B-1NdJSbseY2OVW4f-dghjdJ=w408-h544-k-no
   address: Felix-Wankel-Straße 31, 53881 Euskirchen-Roitzheim, Deutschland
@@ -12079,6 +15571,9 @@
     - day: Mittwoch
       hours: 08:00 to 17:00
   distance: 61.92
+  scrapePrices:
+    prices: []
+    note: No monthly prices found, only prices for 4-week periods.
 - title: Düren Umzug und Selfstorage GmbH
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcB3qmRiRN2ek5C8zXjsweCxubva7z-FKyUfZlv9kH2pEJYgIAxjRsiOmdpVBARtYGHFw-66IsEpHjjM_MyZ5DuSTA3bPO9nfX-xHzZqOHN4CRYbI0UbmcViLQ0axLvgJ06-eVMSw=w426-h240-k-no
   address: Friesdorfer Str. 189-193, 53175 Bonn, Deutschland
@@ -12155,6 +15650,19 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 62.17
+  scrapePrices:
+    prices:
+      - sqm: 3.8
+        price: 130.89
+        teaser_price: null
+        teaser_months: null
+        comment: 15% discount applied.
+      - sqm: 5.4
+        price: 172.54
+        teaser_price: null
+        teaser_months: null
+        comment: 15% discount applied.
+    note: ""
 - title: Shurgard Self Storage Bonn Bad Godesberg
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WlyCsVRVLrLHZ7nWJhNVsw&cb_client=search.gws-prod.grass&w=408&h=240&yaw=231.0375&pitch=0&thumbfov=100
   address: Friesdorfer Str. 137, 53175 Bonn, Deutschland
@@ -12173,6 +15681,24 @@
   reviewsCount: null
   openingHours: []
   distance: 62.18
+  scrapePrices:
+    prices:
+      - comment: Most popular
+        price: 58
+        sqm: 3
+      - comment: Most popular
+        price: 36
+        sqm: 1.5
+      - comment: Most popular
+        price: 103
+        sqm: 9
+      - comment: null
+        price: 71
+        sqm: 4.5
+      - comment: null
+        price: 84
+        sqm: 6
+    note: Prices are displayed with a discount. The original prices are not visible.
 - title: RentaBox24 Self-Storage Königswinter
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeqAExR1DtHjAM679g3E-qgtZ4sJJ8Q-AvUCrnYbkcLyhFuRp3G5NNufwmMnhRtR1dzODqr-3v-DxAnmYoaOoXXVLFVcqIIrY4avUFOdKlikH4tabbJxkBcwPWGN9rsYivn-v4nx0D1uAHi=w408-h612-k-no
   address: Hauptstraße 15, 53639 Königswinter, Deutschland
@@ -12381,6 +15907,19 @@
     - day: Mittwoch
       hours: 08:00 to 17:00
   distance: 63.19
+  scrapePrices:
+    prices:
+      - sqm: 15
+        price: 140
+        teaser_price: null
+        teaser_months: null
+        comment: Innenmaße 6m x 2,5m x 2,4m(LxBxH)
+      - sqm: 18
+        price: 140
+        teaser_price: null
+        teaser_months: null
+        comment: Innenmaße 7,2m x 2,5m x 2,5m(LxBxH)
+    note: ""
 - title: Storebox - Dein Lager nebenan
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLepdAmDyc0qZZ4VvtVjF61SOC7e57tHqWfuW09iP4Tuv3lYkkwUBtQROsGXHGKcRnmGS2pe3C7W6KLXDAy89B8CyKIEWmNbFXkxPVVTOW_nVlBdTCp2LRToPlJ4csQ7Nvx1NzGe=w408-h840-k-no
   address: Waltroper Str. 40, 44536 Lünen, Deutschland
@@ -12419,6 +15958,84 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 63.49
+  scrapePrices:
+    prices:
+      - sqm: 6.6
+        price: 149.39
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 3.7
+        price: 96.29
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 3.2
+        price: 83.69
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 3.2
+        price: 83.69
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 4.1
+        price: 92.79
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 2.3
+        price: 64.79
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 4.2
+        price: 94.39
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 2.4
+        price: 67.49
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 4
+        price: 101.69
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 8.5
+        price: 160.79
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 12.3
+        price: 231.29
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 9.8
+        price: 178.39
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 4.9
+        price: 106.39
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 7.2
+        price: 142.39
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 9.4
+        price: 172.79
+        teaser_price: null
+        teaser_months: null
+        comment: null
+    note: All prices are discounted.
 - title: HammerBox
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcc4zUqTUL9M7i00oaFLNF-kQEw92dyskl7xrozisuzLcGlRiQ-4qqhjwhFXGDbfC2qLt2UykGDARoPDLs55Baf-TQprZGRq0Lrm32u4tZ3_j6NFR_XyvUFiWZuwpox80_Jr-CP=w408-h306-k-no
   address: Auf d. Hüls 103, 52080 Aachen, Deutschland
@@ -12549,6 +16166,22 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 65.33
+  scrapePrices:
+    prices:
+      - price: 110
+        comment: Stellplatz WoMo, eigener Stromanschluss, Stellfläche ca. 35 m²
+      - price: 124
+        comment: Garage-R, 3,5m x 6m, Torhöhe 2,5m
+      - price: 174
+        comment: Garage-M, 3,5m x 8m, Torhöhe 3,5m
+      - price: 204
+        comment: Garage-L, 3,5m x 9m, Torhöhe 3,5m
+      - price: 234
+        comment: Garage-XL, 3,5m x 10m, Torhöhe 3,5 / 4m
+      - price: 264
+        comment: Garage-XXL, 3,5m x 12m, Torhöhe 4m
+    note: Prices are monthly and do not include VAT. Minimum rental period is 12
+      months.
 - title: Ihr Umzug
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLen9NmbeolcbSvT6KXGLaKgefR-ZcnafSVUFvpDmJ4wBhCBt4a37hc5Rb_TiP6A4WiwF09zzuAVnRhgmekSTgE0d-Ns_P5ELo3k41YCCcQBt9zdjvZMskp1HJhtooE8k4_FOxlWsw=w408-h306-k-no
   address: Am Wiesenpfad 43, 53340 Meckenheim, Deutschland
@@ -12796,6 +16429,18 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 66.01
+  scrapePrices:
+    prices:
+      - sqm: 14
+        price: 212
+        teaser_price: null
+        teaser_months: null
+        comment: Minimum rental duration of 2 months for this price. After the minimum
+          duration, the price is €200/month for a minimum of 6 months, and
+          €188/month for a minimum of 10 months.
+    note: Opening date is December 17, 2026. Prices listed are for the 'Zweitbox
+      blank' (empty container). A deposit of €250 and a 1-month notice period
+      apply after the minimum rental duration.
 - title: Umzüge und Entrümpelungen Grossekemper & TransMoto
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=q7A4UYIviyJxVgWFut3adg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=157.09102&pitch=0&thumbfov=100
   address: Hans-Böckler-Straße 21, 58638 Iserlohn, Deutschland
@@ -12934,6 +16579,80 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 67.64
+  scrapePrices:
+    prices:
+      - sqm: 1.1
+        price: 34.49
+        teaser_price: 46
+        teaser_months: null
+        comment: for Aachen Mitte and Aachen Oppenhoffallee
+      - sqm: 8.2
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: max size for Aachen Mitte
+      - sqm: 14.4
+        price: null
+        teaser_price: null
+        teaser_months: null
+        comment: max size for Aachen Oppenhoffallee
+      - sqm: 8.9
+        price: 216.74
+        teaser_price: 255
+        teaser_months: null
+        comment: 15% discount applied
+      - sqm: 8.1
+        price: 204.84
+        teaser_price: 241
+        teaser_months: null
+        comment: 15% discount applied
+      - sqm: 2.8
+        price: 101.69
+        teaser_price: 113
+        teaser_months: null
+        comment: 10% discount applied
+      - sqm: 2.7
+        price: 98.99
+        teaser_price: 110
+        teaser_months: null
+        comment: 10% discount applied
+      - sqm: 3.5
+        price: 114.74
+        teaser_price: 135
+        teaser_months: null
+        comment: 15% discount applied
+      - sqm: 2.6
+        price: 96.29
+        teaser_price: 107
+        teaser_months: null
+        comment: 10% discount applied
+      - sqm: 1.4
+        price: 56.69
+        teaser_price: 63
+        teaser_months: null
+        comment: 10% discount applied
+      - sqm: 1.2
+        price: 48.59
+        teaser_price: 54
+        teaser_months: null
+        comment: 10% discount applied
+      - sqm: 1.5
+        price: 60.29
+        teaser_price: 67
+        teaser_months: null
+        comment: 10% discount applied
+      - sqm: 1.3
+        price: 53.09
+        teaser_price: 59
+        teaser_months: null
+        comment: 10% discount applied
+      - sqm: 5.8
+        price: 162.34
+        teaser_price: 191
+        teaser_months: null
+        comment: 15% discount applied
+    note: Prices are ongoing monthly rates with discounts applied. Specific discount
+      durations are not mentioned.
 - title: Bloedorn Container GmbH
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfd_-iyQRi7AgYKMu3fN6ek9P8KthkF2SUC5hpalyJglomzudnFLbMxT5uzVRubPclCRTb2UWgplyzYEXAzQZK6x3bY_iS03DwZ7idLnGNrCQq2WTcOEuf3e-Or6bHKw8Qur6Y7=w408-h272-k-no
   address: Giselherstraße 1, 44319 Brackel, Deutschland
@@ -13010,6 +16729,36 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 69.32
+  scrapePrices:
+    prices:
+      - comment: First month free. Prices vary depending on size and additional
+          services.
+        price: 139
+        teaser_months: 1
+        teaser_price: 0
+        sqm: 28
+      - comment: First month free. Prices vary depending on size and additional
+          services.
+        price: null
+        teaser_months: 1
+        teaser_price: 0
+        sqm: 56
+      - comment: First month free. Prices vary depending on size and additional
+          services.
+        price: null
+        teaser_months: 1
+        teaser_price: 0
+        sqm: 28
+      - comment: First month free. Prices vary depending on size and additional
+          services.
+        price: null
+        teaser_months: 1
+        teaser_price: 0
+        sqm: 56
+    note: Prices are indicative and may vary. The page mentions 'ab 139 € / 4
+      Wochen' for 28m² and 'Erste Miete geschenkt!' (first rent free). Specific
+      prices for other sizes are not listed, but options like 21m², 28m², and
+      56m² are shown. Some units are not available.
 - title: Lagerflächen, Stellplätze für Wohnwagen & Wohnmobile sowie Freiflächen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfW4Z2ASIagPoAAJLfzWHWguKuLeR10UVP5Y9IOyDU-28JOBaV0v22cuI37DTeRuI78tkHcH07GwUlSskaKyRj7Dpu6My86cLU1IVl8_hRBkmTxK4U-Oqw-_0q-m3JJJ-qDHdNdXQ=w408-h306-k-no
   address: Zum Lonnenhohl 30, 44319 Brackel, Deutschland
@@ -13096,6 +16845,10 @@
     fiveStar: 1
   openingHours: []
   distance: 70.11
+  scrapePrices:
+    prices: []
+    note: The website states that all nine storage units are currently rented out.
+      It is not possible to provide pricing information at this time.
 - title: Blaue Boxen Self Storage - Bad Honnef
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfrPoBT_2b8vIh0Bx7Bjq5Zaje9e1dPKS7qQ_5PsC4ZeUznjoorx8NyYSrpFzNwfm4i9bGthsO5sfb_zRSOC3At9JpBd3Zg-XpahkndaWbRqAchyj_gyBbWSTuaHvMFaKJVqpnziw=w408-h306-k-no
   address: August-Lepper-Straße 91, 53604 Bad Honnef, Deutschland
@@ -13150,6 +16903,30 @@
       - day: Mittwoch
         hours: 24 Stunden geöffnet
   distance: 70.4
+  scrapePrices:
+    prices:
+      - sqm: 3
+        price: 59
+        teaser_price: 49
+        teaser_months: 24
+        comment: Offer price for 24 months, then 59€/month.
+      - sqm: 6
+        price: 114
+        teaser_price: 95
+        teaser_months: 24
+        comment: Offer price for 24 months, then 114€/month.
+      - sqm: 9
+        price: 164
+        teaser_price: 136
+        teaser_months: 24
+        comment: Offer price for 24 months, then 164€/month.
+      - sqm: 12
+        price: 209
+        teaser_price: 174
+        teaser_months: 24
+        comment: Offer price for 24 months, then 209€/month.
+    note: Prices are valid for 24 months, after which they increase. The offer price
+      is displayed as the teaser price.
 - title: Lagerhallen Unna - Lagerflächen und Freiflächen
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfBu8IiwrVOBPGhxKdzUbldwBZPFDqnap7zptOtqxHGFnZQ58_pwrZ3d8YOyZ6KFg-fda0mouDbBNhvaQnd05pMeiZ8fCe8bSGZUZGf5dk2_VY4CT6bg1sOSXzUJn8ssYkp9-kv=w408-h310-k-no
   address: Dortmunder Str. 90, 59427 Unna-Massen, Deutschland
@@ -13264,6 +17041,10 @@
     - day: Mittwoch
       hours: 09:00 to 17:00
   distance: 71.18
+  scrapePrices:
+    prices: []
+    note: Could not retrieve prices from the provided URL due to a server error.
+      Please check the website or try again later.
 - title: Lagerboxen24
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=IqSdz6HPiU8BDO3to7Zaqg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=302.74878&pitch=0.20530277&thumbfov=100
   address: Heideweg 13, 53604 Bad Honnef-Rottbitze, Deutschland
@@ -13334,6 +17115,9 @@
     - day: Mittwoch
       hours: 06:00 to 22:00
   distance: 71.94
+  scrapePrices:
+    prices: []
+    note: No pricing information found on the page.
 - title: Boxenpark.de
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLd5pO13nxPpP7HkEkarrmnrAjHAPntudkcS71r6tfNdyFhTXEAOWS9vBYNB_Gfy6d-l5rwnBZyP-5-_zds6XieFqDjnk9kMvFZwrDICqaDYKX-0grEy1_rcTs-hYBpAIUXee9u1EVqLdXY=w408-h306-k-no
   address: Heideweg 26, 53604 Bad Honnef-Rottbitze, Deutschland
@@ -13509,6 +17293,9 @@
     fiveStar: 5
   openingHours: []
   distance: 72.68
+  scrapePrices:
+    prices: []
+    note: No prices found on the website.
 - title: A-Z Immobilien Vogel
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfvKzH-XtUWHP0zOZ_O5mh4abshNRsD15gebKnKhi1PPOb46KV4AowTt3xYk4G_2Ow2CFTZSTDnlnL17wKvx_4hCOWBw2alXQkJV7lcNeAcUXkJjzmNPcJ7V0BZSExs5HKDE1FD=w426-h240-k-no
   address: Dorfstraße 39, 47574 Goch, Deutschland
@@ -13585,6 +17372,15 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 73.97
+  scrapePrices:
+    prices:
+      - sqm: 14
+        price: 109
+        teaser_price: null
+        teaser_months: null
+        comment: Price includes storage container. Add 20€/month for electricity and
+          light. Actual electricity consumption is billed separately.
+    note: Only one size (14 sqm) is listed.
 - title: SB-Raum
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfMXV3QklW-Jqp6uqW_tJ7TTg8agk5b-XC1LigkYi0pvSE9o6Roo1hDFnRUbrMSbP0TFvWuAXuQuWJehaxu4szYDi5rB-SkcvPqUerFyxv-6dD6Y_xUX7yWk6vFmPwElgyAPxBJ=w408-h362-k-no
   address: In d. Trift 43, 57462 Olpe, Deutschland
@@ -13635,6 +17431,36 @@
   reviewsCount: null
   openingHours: []
   distance: 76.81
+  scrapePrices:
+    prices:
+      - comment: The price is for 1.5 m³.
+        sqm: 0.75
+        price: 24.99
+      - comment: The price is for 3.0 m³.
+        sqm: 1.5
+        price: 49.98
+      - comment: The price is for 6.0 m³.
+        sqm: 3
+        price: 55.93
+      - comment: The price is for 7.5 m³.
+        sqm: 3.75
+        price: 89.25
+      - comment: The price is for 15.0 m³.
+        sqm: 7.5
+        price: 142.8
+      - comment: The price is for 10.0 m³.
+        sqm: 5
+        price: 83.3
+      - comment: The price is for 15.0 m³.
+        sqm: 7.5
+        price: 113.05
+      - comment: The price is for 30.0 m³.
+        sqm: 15
+        price: 208.25
+      - comment: The price is for 30.0 m³.
+        sqm: 15
+        price: 267.75
+    note: Prices are listed as monthly rates including VAT.
 - title: SÄBU Morsbach GmbH
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdgLGIhCeT4l3tfd7aibkaaLAP4Ei75jVknpZ2ZmNG3_uZZOrga6OcUIMiAlS5MFVkHLdL1vrkzbxGFeaCE0oOYHPeg0qu-dndb-6uUkOE0wBy9ZrYNVqwsjgp9vbbkikdo-RM=w408-h280-k-no
   address: Zum Systembau 1, 51597 Morsbach, Deutschland
@@ -13673,6 +17499,10 @@
     - day: Mittwoch
       hours: 07:30 to 16:30
   distance: 78.04
+  scrapePrices:
+    prices: []
+    note: The website does not list self-storage unit sizes or prices. It focuses on
+      modular buildings, container solutions, and hazardous material storage.
 - title: Yellow-Tiger-Selfstorage GmbH
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdWT27a30s4ZWP_b4QkR5Ssbg9n2bd2K-Gv7dRxmVzBX1uOd5c7ckrgOeAHsLme_R4-Mmp1u2mOQei0zozO5qFx0lfAgRu1WXX5TTJGtc4rQaVLY-aA0sYQ4wuoFGRiL4jZE04Z=w408-h271-k-no
   address: Lohwall 8, 48249 Dülmen, Deutschland
@@ -13761,6 +17591,31 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 78.52
+  scrapePrices:
+    prices:
+      - comment: Prices are listed as 'brutto' which typically includes VAT in Germany.
+        sqm: 4
+        price: 10
+        teaser_price: null
+        teaser_months: null
+      - sqm: 7
+        price: 40
+        teaser_price: null
+        teaser_months: null
+      - sqm: 10
+        price: 70
+        teaser_price: null
+        teaser_months: null
+      - sqm: 13
+        price: 100
+        teaser_price: null
+        teaser_months: null
+      - sqm: 13
+        price: 130
+        teaser_price: null
+        teaser_months: null
+    note: Prices are indicative starting prices and may vary by location and
+      specific unit size. The lowest price per square meter is €10.00.
 - title: Hufschmidt Umzüge
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLeVkqy7Rrj40g9GY0tPuN4QW1v52gJ3gq3qwiHFHz679rvocp47ATOIyhDttUn48l7fVjqxqPAUhFGv7uSCGUyqqeumhv3QXG1zeYGTymN-WtmXASgyYSVr9P2h3KsbxJqMP7GF_w=w408-h408-k-no
   address: Van-den-Bergh-Straße 42, 47533 Kleve, Deutschland
@@ -13914,6 +17769,10 @@
     - day: Mittwoch
       hours: 06:00 to 21:30
   distance: 81.42
+  scrapePrices:
+    prices: []
+    note: The website does not list prices. They state that prices are individual
+      and that customers should contact them for a personal consultation.
 - title: Rent a Container
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7-CVVgAws0_XpuptEIqFvg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=14.632257&pitch=0&thumbfov=100
   address: Schnellewindgasse 18, 4701 Eupen, Belgien
@@ -13990,6 +17849,9 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 82.48
+  scrapePrices:
+    prices: []
+    note: Specific unit sizes and prices are not available on the provided webpage.
 - title: Garagenpark-Coesfeld
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdYF2_dLX2w6xGX-hfOOAnwTjlSgT8mA0OYXVGgWxnJrOv8TilTqhONcxyxYaUlEqKGR9I0CPi26h5rzkyHIp3O6yrtpVbZv8EEKCblqFKgx5GXb2qgEVgLY-5KEJg4hkwTG75pmA=w426-h240-k-no
   address: Erlenweg 111, 48653 Coesfeld, Deutschland
@@ -14212,6 +18074,49 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 88.77
+  scrapePrices:
+    prices:
+      - sqm: 1.5
+        price: 57
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 1.6
+        price: 61
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 1.7
+        price: 64
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 1.7
+        price: 64
+        teaser_price: null
+        teaser_months: null
+        comment: "H: 2.5 m"
+      - sqm: 2.8
+        price: 90.89
+        teaser_price: 101
+        teaser_months: null
+        comment: -10%
+      - sqm: 3.2
+        price: 96.04
+        teaser_price: 113
+        teaser_months: null
+        comment: -15%
+      - sqm: 4
+        price: 113.89
+        teaser_price: 134
+        teaser_months: null
+        comment: -15%
+      - sqm: 7.4
+        price: 152.99
+        teaser_price: 204
+        teaser_months: null
+        comment: -25%
+    note: null
 - title: XXL Garagen, Seecontainer und Stellplätze in Werl - 24/7 videoüberwacht
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcpjZ1fZZzwMoDCdezF3MTOxQqT18esbNMhzmVL64JDw7XEnfWvTNxWPWHGawEJchbH8-p7wdvE9HB39txNkb_3G80ZzD66FS95ggVKFfoxPjGhEYzbikP_a294gm0xisOScme6QQ=w433-h240-k-no
   address: Zur Mersch 16, 59457 Werl, Deutschland
@@ -14463,6 +18368,19 @@
       - day: Mittwoch
         hours: 06:00–22:00
   distance: 91.42
+  scrapePrices:
+    prices:
+      - sqm: 4.8
+        price: 80
+        comment: "Volume: 9.90 m³"
+      - sqm: 6.7
+        price: 100
+        comment: "Volume: 16 m³"
+      - sqm: 14
+        price: 130
+        comment: "Volume: 33 m³"
+    note: Prices are valid for monthly rent. Discounts are available for advance
+      payment of 12 months.
 - title: SPEICHER-BOX Siegen – Jetzt einfach Garage, Lager oder Selfstorage mieten
     in Siegen!
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLf8XsqLKHRffbSU6M2bZuIX8mfHcV56YkbCe9jBfqy30q-Hq4hF2zuvfs9_XjH07VDHoZDqG7DGvWTd72-JSww99se70gi491sXRedz9vlLZT66M1Gyu3uaB_oFFg30P2WqQws=w408-h271-k-no
@@ -14648,6 +18566,39 @@
       - day: Mittwoch
         hours: 07:00–21:00
   distance: 93.13
+  scrapePrices:
+    prices:
+      - comment: Meest populair
+        price: 145
+        sqm: 11
+        teaser_months: null
+        teaser_price: null
+      - comment: Beste Deal, Laatste opslagruimte, Meest populair
+        price: 98
+        sqm: 4.5
+        teaser_months: null
+        teaser_price: null
+      - comment: Meest populair
+        price: 32
+        sqm: 1.5
+        teaser_months: null
+        teaser_price: 65
+      - comment: Beste Deal, Laatste opslagruimte
+        price: 36
+        sqm: 1.5
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 36
+        sqm: 1
+        teaser_months: null
+        teaser_price: null
+      - comment: null
+        price: 22
+        sqm: 1
+        teaser_months: null
+        teaser_price: 44
+    note: Prices found on the page.
 - title: SelfStorageBox Genk Centrum
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLcDblUOkOW6rUyINqYfAptXTSVxpYCsN4QVXOW-4PP-63GJ_1AuzbP8piFGnsquZ9odBCLlN1hsATsVxP9a6QjlUP0hkwgOp4y42WfMUmfDzZ69_FQBY5-a8sGmLBl4Ye9XYM1R982rg47i=w408-h272-k-no
   address: Europalaan 52, 3600 Genk, Belgien
@@ -14686,6 +18637,10 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 93.54
+  scrapePrices:
+    prices: []
+    note: Genk Centrum is currently fully booked. Prices for Genk Zwartberg are
+      available.
 - title: Hübner Lagerparks GmbH - Verwaltung
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=rHCUtqVtULzruWtijX3kug&cb_client=search.gws-prod.grass&w=408&h=240&yaw=20.291288&pitch=0&thumbfov=100
   address: Welterstraße 54, 57072 Siegen, Deutschland
@@ -14864,6 +18819,10 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 95.62
+  scrapePrices:
+    prices: []
+    note: The provided URL resulted in a 404 error, indicating that the page does
+      not exist. Therefore, pricing information could not be retrieved.
 - title: BOXIE24 Lagerraum Münster-Süd | Self Storage
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfgQm5ybOmK8k_zubvrSdcGvOep2jtmGE3oUKTdlefjHaYW1gQQDWBKWWf6aZEsFjadRCFNkFvORnRMELkBV8G73yl40BJRuD0we0YJluZZ_NrBhz59M0I5PvznbjR3lPn3v8w=w408-h271-k-no
   address: Stockholmer Str. 17, 48163 Münster, Deutschland
@@ -15068,6 +19027,10 @@
     - day: Mittwoch
       hours: 08:00 to 17:00
   distance: 96.57
+  scrapePrices:
+    prices: []
+    note: Prices are not listed on the website and must be requested via the contact
+      form.
 - title: MyBox Münster - Lagerräume in Münster
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLe04CdAapoopKYkAsZFNwzmeMdw08XtdMWMN5Cm20MZ63avRunjZpjWV3W7Javn4BOoecc4b1lQWeNYSlebTVcpdy2G-kRjJYkjX22FkI82l3s_px20nFY26bqXgxsRumJVBAw=w408-h272-k-no
   address: Harkortstraße 6, 48163 Münster, Deutschland
@@ -15144,6 +19107,19 @@
     - day: Mittwoch
       hours: 08:00 to 21:00
   distance: 97.26
+  scrapePrices:
+    prices:
+      - sqm: 7.5
+        price: 149
+        teaser_price: null
+        teaser_months: null
+        comment: Lagerbox Classic
+      - sqm: 15
+        price: 219
+        teaser_price: null
+        teaser_months: null
+        comment: Lagerbox Deluxe
+    note: null
 - title: Der-Lagermeister | Münster-Süd
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLdEhRDqlRlQ1HQX6Ax2VSVYi5_hxcbKBYvz0yoJomO8AYum9_ViY_15t1VPk0guHcEaYz9ydWvG7XSToNDlB2BrpPrxhOtLD-wavCm0wNu10XQZR6g55QaC3lBCS9TiM8SexIrzI0hAq0-X=w408-h272-k-no
   address: Alte Heroldstraße 21, 48163 Münster, Deutschland
@@ -15182,6 +19158,19 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 97.3
+  scrapePrices:
+    prices:
+      - sqm: 7.5
+        price: 149
+        teaser_price: null
+        teaser_months: null
+        comment: null
+      - sqm: 16
+        price: 219
+        teaser_price: null
+        teaser_months: null
+        comment: null
+    note: null
 - title: Shurgard Self Storage Nijmegen Industrieweg
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLegoLNbLzcqbtJC-21UZLZiMAb0hZTNA8dnZ7nlEX2QfaZo9POzMz5AGd0z0X7xiTsyTvs63P1fHecvxImUt2aNRD6K8BeKAhniUPNg-5lAxioy38sdhOlFRnYjivQ7MDLRU4HG3A=w408-h272-k-no
   address: Industrieweg 50 B, 6541 TW Nijmegen, Niederlande
@@ -15236,6 +19225,44 @@
       - day: Mittwoch
         hours: 07:00–21:00
   distance: 97.75
+  scrapePrices:
+    prices:
+      - sqm: 1.5
+        price: 30
+        teaser_price: 22
+        teaser_months: 1
+        comment: null
+      - sqm: 3
+        price: 55
+        teaser_price: 44
+        teaser_months: 1
+        comment: null
+      - sqm: 4.5
+        price: 70
+        teaser_price: 56
+        teaser_months: 1
+        comment: Meest populair
+      - sqm: 6
+        price: 131
+        teaser_price: 65
+        teaser_months: 1
+        comment: null
+      - sqm: 7.5
+        price: 132
+        teaser_price: 66
+        teaser_months: 1
+        comment: null
+      - sqm: 9
+        price: 136
+        teaser_price: null
+        teaser_months: null
+        comment: Beste Deal
+    note: Found 6 storage units. A promo of '€1 for the first month' is mentioned,
+      but it's unclear which units it applies to or if it's a recurring offer.
+      The listed prices already reflect a discount for some units, with "Meest
+      populair" and "Beste Deal" potentially indicating ongoing promotions or
+      better value. The teaser prices are listed as the price for the first
+      month.
 - title: Shurgard Self Storage Eindhoven West
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLedxMqq3C3JRXxcAxJ3Y30iHD7Q55PLxKuEwew8oaxnKs1DDrwTmMWYvAZGrofYnE6Xa0vMuIrLvkkNLVf4bvfdiMv7LEl1QkYVKailqBwU307KHEKinasxqwFQzh556S74np2wAg=w408-h306-k-no
   address: Wekkerstraat 20, 5652 AN Eindhoven, Niederlande
@@ -15345,6 +19372,12 @@
     - day: Mittwoch
       hours: 08:00 to 18:00
   distance: 98.25
+  scrapePrices:
+    prices: []
+    note: The provided pages do not contain explicit pricing information for
+      self-storage units in Neuwied. The first link contains a price list for
+      Neuwied Block but does not specify exact sqm/EUR prices. The second link
+      is a cookie policy page and does not contain pricing details.
 - title: Shurgard Self Storage Eindhoven Acht
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLfXPAQ4TxqLRI9iaAPIFpyt5b1VRVwMrrn_RpcjC02VLwGB3dAlEM7OX55v6TOUZhisNO31ZUo06QszWmDwNY0hPeJkM4DKAQIXoSaBvZNrt9vJ-NU_yJKF-efDLGmvCshejMZaaA=w408-h306-k-no
   address: Ambachtsweg 1, 5627 BZ Eindhoven, Niederlande
@@ -15399,6 +19432,36 @@
       - day: Mittwoch
         hours: 07:00–21:00
   distance: 98.5
+  scrapePrices:
+    prices:
+      - comment: Pricing for 1.5 sqm is €40/month with a teaser price of €20/month.
+        sqm: 1.5
+        price: 40
+        teaser_price: 20
+        teaser_months: 1
+      - comment: Pricing for 2 sqm is €50/month with a teaser price of €25/month.
+        sqm: 2
+        price: 50
+        teaser_price: 25
+        teaser_months: 1
+      - comment: Pricing for 3 sqm is €62/month with a teaser price of €31/month.
+        sqm: 3
+        price: 62
+        teaser_price: 31
+        teaser_months: 1
+      - comment: Pricing for 6 sqm is €141/month with a teaser price of €106/month.
+        sqm: 6
+        price: 141
+        teaser_price: 106
+        teaser_months: 1
+      - comment: Pricing for Locker (1 sqm) is €21/month with a teaser price of
+          €11/month.
+        sqm: 1
+        price: 21
+        teaser_price: 11
+        teaser_months: 1
+    note: Prices are based on the provided Shurgard Eindhoven Acht webpage. Some
+      prices include a teaser offer for the first month.
 - title: Offerfair Lagerraum Lagerbox
   imageUrl: https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WhASUsEsmcfc8j8dUVodXw&cb_client=search.gws-prod.grass&w=408&h=240&yaw=50.402702&pitch=0&thumbfov=100
   address: Breslauer Str. 74, 56566 Neuwied, Deutschland
@@ -15469,6 +19532,16 @@
     - day: Mittwoch
       hours: 24 Stunden geöffnet
   distance: 98.74
+  scrapePrices:
+    prices:
+      - comment: The rent increases by €20 in the 7th month.
+        price: 119
+        teaser_months: 1
+        teaser_price: 1
+        sqm: 30
+    note: Found one offer for a 15m² unit. The website is for Koblenz, but the
+      address provided in the prompt is for Neuwied. Assuming they are the same
+      location or nearby enough.
 - title: Offerfair Lagerraum Lagerbox
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLealPt4uKrv_w4xtKgOnFaSsoG-MOv31aHoPuam7uTxMAwFCfPjtxoMCjkowO1x-CfelN3Ee1MRdB__s5EKKioArfIxIsYEZf22LiXG4N3J5IUEfajT-r6xwYJDJBO3iGdTwcBqhg=w408-h272-k-no
   address: Memelstraße 10, 56566 Neuwied-Block, Deutschland
@@ -15523,6 +19596,113 @@
       - day: Mittwoch
         hours: 24 Stunden geöffnet
   distance: 99
+  scrapePrices:
+    prices:
+      - comment: The price is 48 EUR for 1.5 sqm, with a discounted price of 43.20 EUR.
+        price: 43.2
+        sqm: 1.5
+      - comment: The price is 62 EUR for 2 sqm, with a discounted price of 55.80 EUR.
+        price: 55.8
+        sqm: 2
+      - comment: The price is 75 EUR for 2.5 sqm, with a discounted price of 67.50 EUR.
+        price: 67.5
+        sqm: 2.5
+      - comment: The price is 87 EUR for 3 sqm, with a discounted price of 78.30 EUR.
+        price: 78.3
+        sqm: 3
+      - comment: The price is 98 EUR for 3.5 sqm, with a discounted price of 88.20 EUR.
+        price: 88.2
+        sqm: 3.5
+      - comment: The price is 108 EUR for 4 sqm, with a discounted price of 97.20 EUR.
+        price: 97.2
+        sqm: 4
+      - comment: The price is 117 EUR for 4.5 sqm, with a discounted price of 105.30
+          EUR.
+        price: 105.3
+        sqm: 4.5
+      - comment: The price is 125 EUR for 5 sqm, with a discounted price of 112.50 EUR.
+        price: 112.5
+        sqm: 5
+      - comment: The price is 132 EUR for 5.5 sqm, with a discounted price of 118.80
+          EUR.
+        price: 118.8
+        sqm: 5.5
+      - comment: The price is 138 EUR for 6 sqm, with a discounted price of 124.20 EUR.
+        price: 124.2
+        sqm: 6
+      - comment: The price is 146.25 EUR for 6.5 sqm, with a discounted price of 131.63
+          EUR.
+        price: 131.63
+        sqm: 6.5
+      - comment: The price is 154 EUR for 7 sqm, with a discounted price of 138.60 EUR.
+        price: 138.6
+        sqm: 7
+      - comment: The price is 161.25 EUR for 7.5 sqm, with a discounted price of 145.13
+          EUR.
+        price: 145.13
+        sqm: 7.5
+      - comment: The price is 168 EUR for 8 sqm, with a discounted price of 151.20 EUR.
+        price: 151.2
+        sqm: 8
+      - comment: The price is 174.25 EUR for 8.5 sqm, with a discounted price of 156.83
+          EUR.
+        price: 156.83
+        sqm: 8.5
+      - comment: The price is 180 EUR for 9 sqm, with a discounted price of 162 EUR.
+        price: 162
+        sqm: 9
+      - comment: The price is 185.25 EUR for 9.5 sqm, with a discounted price of 166.73
+          EUR.
+        price: 166.73
+        sqm: 9.5
+      - comment: The price is 190 EUR for 10 sqm, with a discounted price of 171 EUR.
+        price: 171
+        sqm: 10
+      - comment: The price is 199.50 EUR for 10.5 sqm, with a discounted price of 179.55
+          EUR.
+        price: 179.55
+        sqm: 10.5
+      - comment: The price is 209 EUR for 11 sqm, with a discounted price of 188.10 EUR.
+        price: 188.1
+        sqm: 11
+      - comment: The price is 218.50 EUR for 11.5 sqm, with a discounted price of 196.65
+          EUR.
+        price: 196.65
+        sqm: 11.5
+      - comment: The price is 228 EUR for 12 sqm, with a discounted price of 205.20 EUR.
+        price: 205.2
+        sqm: 12
+      - comment: The price is 237.50 EUR for 12.5 sqm, with a discounted price of 213.75
+          EUR.
+        price: 213.75
+        sqm: 12.5
+      - comment: The price is 247 EUR for 13 sqm, with a discounted price of 222.30 EUR.
+        price: 222.3
+        sqm: 13
+      - comment: The price is 256.50 EUR for 13.5 sqm, with a discounted price of 230.85
+          EUR.
+        price: 230.85
+        sqm: 13.5
+      - comment: The price is 275.50 EUR for 14 sqm, with a discounted price of 247.95
+          EUR.
+        price: 247.95
+        sqm: 14
+      - comment: The price is 275.50 EUR for 14.5 sqm, with a discounted price of 247.95
+          EUR.
+        price: 247.95
+        sqm: 14.5
+      - comment: The price is 285 EUR for 15 sqm, with a discounted price of 256.50 EUR.
+        price: 256.5
+        sqm: 15
+      - comment: The price is 294.50 EUR for 15.5 sqm, with a discounted price of 265.05
+          EUR.
+        price: 265.05
+        sqm: 15.5
+      - comment: The price is 304 EUR for 16 sqm, with a discounted price of 273.60 EUR.
+        price: 273.6
+        sqm: 16
+    note: Prices are per month including 19% VAT. Prices are subject to change and
+      errors. Prices are from October 2026.
 - title: Garagen & Lagerpark Hartenfels
   imageUrl: https://lh3.googleusercontent.com/grass-cs/AABkmLc_IhuCcC8R15zVfKsezyruiMc0XFtmWoe6fPRjqN1xpMnI3Wr_oauyXohmlT4gpqRs0uLggwy8JWBfsvUnMtOWwe6o7bkQtaCTO1w558tU0DI7loDYLVTSdtf7Fw2HCsZzPbLoig=w408-h408-k-no
   address: Am Oberacker 4, 56244 Hartenfels, Deutschland
@@ -15547,3 +19727,7 @@
     fiveStar: 2
   openingHours: []
   distance: 99.84
+  scrapePrices:
+    prices: []
+    note: All garage and storage spaces are currently rented. The website offers to
+      add interested parties to a waiting list.
