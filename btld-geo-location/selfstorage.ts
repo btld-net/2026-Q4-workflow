@@ -19,7 +19,7 @@ import type { ChatCompletionMessageParam } from 'openai/resources';
 */
 
 const FILE = 'selfstorage.yaml';
-const MODEL = 'google/gemini-2.5-flash-lite';
+const MODEL = 'deepseek/deepseek-v4.1-flash';
 
 const GOOGLE_MAPS_OPTIONS = {
   origin: { lat: 51.200841, lng: 6.782714 }, // Himmelgeister Strasse, Düsseldorf
@@ -76,15 +76,20 @@ function prompt(entry: Record<string, any>): ChatCompletionMessageParam[] {
     {
       role: 'system',
       content: `
-        Find self-storage unit sizes and monthly EUR prices for this location.
-        Fetch the website first; use search_pages if needed.
-        End with a single JSON object:
-        {"prices":[{"sqm":2.5,"price":59,"teaser_price":1,"teaser_months":1,"comment":"..."}],"note":"..."}
-        using numbers (or null) for sqm, price, teaser_price, and teaser_months.
-        If a size is only given in cubic meters (m³), give aprox sqm value assuming a 2 m room height (m³ / 2) and note the original m³ in "comment".
-        "price" is always the ongoing monthly EUR rate (if a discount is permanent, put the discounted rate in "price" and null for teaser_*).
-        Only if a promo is temporary ("Lockangebot", e.g. "1 € im 1. Monat") and increases after a few months, put the initial rate in "teaser_price", duration in "teaser_months", and eventual rate in "price".
-        If no prices are found, return {"prices":[],"note":"short reason why"}.
+        Extract self-storage unit sizes and EUR prices ONLY for the exact branch/address in the user message (ignore other cities/branches on the same page).
+        Fetch the website first; use search_pages only if needed.
+
+        Return a single JSON object and nothing else:
+        {"period":"month","vat_excluded":false,"prices":[{"sqm":2.5,"price":59,"teaser_price":1,"teaser_months":1,"comment":""}],"note":""}
+
+        Rules:
+        - "period": billing cycle of the extracted prices: "month", "4weeks", or "week". Do NOT convert weekly or 4-week prices yourself — report the raw numbers as shown on the site.
+        - "vat_excluded": true only if prices are explicitly net/exkl. MwSt., otherwise false.
+        - "price": the REGULAR ongoing EUR rate (after any temporary promo ends). Skip units with no concrete price. Do NOT attach generic "ab X €" starting prices to unrelated sizes.
+        - "teaser_price" & "teaser_months": ONLY for temporary promos ("Lockangebot", e.g. "1 € im 1. Monat" or "50% in den ersten 2 Monaten"). Always ensure teaser_price < price, and convert weeks to months (e.g. 8 weeks = 2). If only a temporary discounted price is shown and the regular price is unknown, set price: null and put the discounted rate in teaser_price. Otherwise both must be null.
+        - "sqm": floor area in m². If L×W dimensions are given, use L×W. Only if volume (m³) is given without floor area, use m³ / 2. For size ranges with a starting price (e.g. "8–60 m² ab 130 €"), use the lower bound (8).
+        - Deduplicate identical (sqm, price) pairs. Keep "comment" under 60 chars and specific to that unit only (never repeat the full price table).
+        - If no unit prices are found, return {"period":"month","vat_excluded":false,"prices":[],"note":"short reason"}.
       `,
     },
     {
@@ -193,7 +198,7 @@ async function callScrapingModelForJson(messages: ChatCompletionMessageParam[]) 
     },
   };
 
-  const TOOL_FETCH: RunnableToolFunction<{ url: string; maxChars?: number }> = {
+  const TOOL_FETCH: RunnableToolFunction<{ url: string; uncapped?: boolean }> = {
     type: 'function',
     function: {
       name: 'fetch_page',
@@ -207,14 +212,14 @@ async function callScrapingModelForJson(messages: ChatCompletionMessageParam[]) 
             type: 'string',
             description: 'Full HTTP/HTTPS URL to read (e.g. from search_pages result link)',
           },
-          maxChars: {
-            type: 'integer',
-            description: `Max characters to return before truncating (default: ${FETCH_MAX_CHARS})`,
+          uncapped: {
+            type: 'boolean',
+            description: 'Set true only if a previous fetch was truncated before the needed content',
           },
         },
         required: ['url'],
       },
-      function: ({ url, maxChars }) =>
+      function: ({ url, uncapped }) =>
         ky
           .get(`https://r.jina.ai/${url}`, {
             timeout: 30_000,
@@ -222,7 +227,7 @@ async function callScrapingModelForJson(messages: ChatCompletionMessageParam[]) 
             headers: { Authorization: `Bearer ${process.env.JINA_API_KEY}` },
           })
           .text()
-          .then((text) => text.slice(0, maxChars ?? FETCH_MAX_CHARS))
+          .then((text) => text.slice(0, uncapped ? FETCH_MAX_CHARS * 10 : FETCH_MAX_CHARS))
           .catch((err) => `Error: ${err.message}`),
     },
   };
@@ -235,12 +240,15 @@ async function callScrapingModelForJson(messages: ChatCompletionMessageParam[]) 
 
   try {
     const runner = openrouter.chat.completions
-      .runTools({
-        model: MODEL,
-        stream: true,
-        tools: [TOOL_SEARCH, TOOL_FETCH],
-        messages,
-      })
+      .runTools(
+        {
+          model: MODEL,
+          stream: true,
+          tools: [TOOL_SEARCH, TOOL_FETCH],
+          messages,
+        },
+        { maxChatCompletions: 10 },
+      )
       .on('functionToolCall', (call) => console.log(`\n  -> ${call.name}(${call.arguments})`))
       .on('content', (delta) => process.stdout.write(delta))
       .on('chatCompletion', (c) => {
